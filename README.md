@@ -1,4 +1,4 @@
-# LOW TIDE (working title)
+# GREY MERIDIAN
 
 A noir survival-RPG set in London, 2081, inspired by the world of *Blade Runner*.
 Browser game, built with TypeScript, React, Vite and Ink, hosted on GitHub Pages.

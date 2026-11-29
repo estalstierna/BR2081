@@ -1,6 +1,6 @@
-# LOW TIDE — Game Design Document
+# GREY MERIDIAN — Game Design Document
 
-> Working title. Repo: `BR2081`. Version: design draft 0.1 (2026-11-29)
+> Repo: `BR2081`. Version: design draft 0.2 (2026-11-29)
 
 A noir survival-RPG set in London, 2081, inspired by the world of *Blade Runner*.
 You start with nothing in a drowning city owned by a corporation, and you build
@@ -151,6 +151,9 @@ its own in the world sim.
 - **"Wren"**, a replicant nurse (M6 model) at the night clinic under the
   Waterloo arches. Secretly works with the Lantern. A possible companion and
   romance.
+- **Auntie Bisi**, runs a noodle stall under the Waterloo arches. Nigerian-
+  Londoner, sixties, sees everything, feeds rookies on credit, gossips for a
+  living.
 - **Halloran Pryce**, Meridian "liaison officer" at Lambeth Station. Polite,
   helpful, always in the room. Knows more about you than you do.
 - **Mother Agnes Tull**, leader of the Tide. Runs the Drowned East from a
@@ -252,16 +255,20 @@ Skills also get a **voice** at times, short inner comments in dialogue
 
 ### 4.3 Origin: human or replicant? (hidden)
 
-At character creation the game secretly rolls the player's **Origin**:
+The player's **Origin** is decided by **chance and by the player's own
+answers**, without the player knowing it is happening.
 
-- **Human** (≈ 50%)
-- **Replicant, Continuity programme** (≈ 50%)
-
-The player is never told. Clues appear for both outcomes, and some clues
-lie. The personal item, the background memories and certain dialogue
-options react to it in small ways. The truth comes out in Act III, and the
-player may get a chance to find out earlier (an illegal bone scan, a
-serial number under heavy make-up, a memory designer's honest opinion).
+- At character creation the game rolls a hidden **Continuity score**
+  between 35 and 65 (0 = certainly human, 100 = certainly replicant).
+- During the game, certain answers move the score a little: the intake
+  interview on day one, the weekly Baseline Interviews, how the player reacts
+  to memories that feel "too perfect", to the personal item turning up in
+  strangers' memories, and to questions about childhood, family and pain.
+  Each answer moves it only 2–10 points, and the player is never shown it.
+- At the end of Act II the score is **locked**: the game rolls once more,
+  with the score as the chance of being a replicant. Below 50 tends towards
+  human, above 50 towards replicant, but nothing is certain until then.
+- Clues appear for both outcomes all through the game, and some clues lie.
 
 Rules:
 - Both outcomes must feel equally possible for most of the game.
@@ -400,7 +407,26 @@ Combat is rare and lethal. It plays as a short, turn-based **Standoff**:
 - Anyone can die in 1–2 hits. Injuries last for days.
 - There is often a way to avoid violence, and that way is usually harder.
 
-### 5.8 Failure and death
+### 5.8 Difficulty
+
+Chosen at the start, can be changed later (except Permadeath).
+
+| Level | Needs drop | Prices and rent | Notes |
+|---|---|---|---|
+| **Drizzle** | Slowly | Low | For the story. Mistakes are forgiven. |
+| **Downpour** (default) | Normal | Normal | The intended experience. Money is always a little short. |
+| **Surge** | Fast | High | Every choice hurts. Intended with Permadeath. |
+
+### 5.9 Romance
+
+Some companions can become **partners**: in v0.1 the seeds are planted with
+**Wren** and **Sergeant Varley**, more come later. Romance grows out of the
+relationship value and shared choices, never from a single "romance" button.
+It is low-key and adult in tone (scenes fade out), and it has consequences: a
+partner can be used against you, can leave because of your choices, and has
+opinions about your Origin when the truth comes out.
+
+### 5.10 Failure and death
 
 - **Standard mode:** losing a Standoff or collapsing sends you to a clinic,
   costs money and days, and things happen without you.
@@ -432,7 +458,27 @@ See `docs/art/ART_DIRECTION.md` for the style guide and image prompts.
 Low synth drones, rain, distant ship horns, a lonely saxophone or trumpet in
 the pubs. Free/royalty-free sources or AI-generated music.
 
-### 6.3 Language
+### 6.3 Movement
+
+The player moves by clicking: **city map → district → location**. Inside a
+location the player chooses from actions and people present. Travel inside a
+district takes no time, travel between districts takes one phase (or less,
+with a boat or a car). Later versions may add clickable spots in the scene
+pictures (point-and-click style), but walking around is not planned: the
+time goes into story and systems instead.
+
+### 6.4 Tone and content
+
+- Noir and melancholy first. Humour is dry and rare, mostly from tired people
+  (Varley, Auntie Bisi).
+- Violence is sudden, short and has consequences. It is described, not
+  dwelled on. No gore for its own sake.
+- Politics is shown through people's daily lives, not speeches. The game
+  never tells the player what to think about Meridian or replicants.
+- Hard themes (debt, grief, addiction, exploitation) are allowed but treated
+  seriously. No sexual violence.
+
+### 6.5 Language
 
 All game text in **English**. Narrative voice: short, concrete sentences, in
 the second person ("You").
@@ -484,14 +530,19 @@ features easy.
 
 ---
 
-## 9. Open questions
+## 9. Decisions log
 
-- Should romance be part of the game? (Planned: yes, low-key, with a few
-  companions.)
-- How hard should survival be? Suggest a difficulty setting (*Drizzle,
-  Downpour, Surge*).
-- Free movement within a district (walk around a scene) or click-to-visit
-  locations only? (Planned for v0.1: click-to-visit.)
+| Date | Decision |
+|---|---|
+| 2026-11-29 | Title: **Grey Meridian**. |
+| 2026-11-29 | Romance: yes (5.9). |
+| 2026-11-29 | Difficulty: three levels, Downpour by default, optional Permadeath (5.8). |
+| 2026-11-29 | Origin: random start, moved by the player's answers, locked at end of Act II (4.3). |
+| 2026-11-29 | Movement: click-to-visit locations (6.3). |
+| 2026-11-29 | Tone and content rules (6.4). |
+
+## 10. Open questions
+
 - Should the player be able to start as a replicant who *knows* it (a
   different start in a later version)?
-- Final title: *Low Tide*, *Tallyman*, *Grey Meridian* or something else?
+- Free asset sources for sound and music.

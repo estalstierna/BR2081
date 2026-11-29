@@ -1,4 +1,4 @@
-# LOW TIDE — Art Direction
+# GREY MERIDIAN — Art Direction
 
 All images should look like they come from **one** illustrated world. To get
 that, we first make **one master image** that sets the style. Every later
@@ -33,28 +33,134 @@ it, with the master image as a **style reference**.
 Generate this first. Make 4–8 versions, choose the best one, and save it as
 `assets/art/master.png`. Use the widest format the tool allows (16:9).
 
-### Master prompt
+### Master prompt (detailed, for ChatGPT / DALL·E, Gemini, Flux, Ideogram)
+
+Copy everything in the box. It is long on purpose: the more exact the
+description, the more consistent the result.
 
 ```
-Wide cinematic key art, painterly digital illustration in the style of moody
-graphic-novel concept art, visible brush strokes. London in the year 2081, at
-night, in heavy rain. View from the south bank of the Thames looking north
-across black, rain-pocked floodwater. Old Victorian brick railway arches in
-the foreground, half-flooded, with warm amber light spilling from a noodle
-stall and a small pub under the arches; a rusted red telephone box stands in
-ankle-deep water. A lone police officer in a long dark raincoat with faint
-reflective strips stands with their back to us on wet stone steps leading
-down into the water, holding an old umbrella, looking at the city. Across the
-river, the old London skyline drowned to its lower floors: the dome of
-St Paul's enclosed inside a colossal, monolithic, dark glass corporate tower
-that rises into low clouds, thin cyan light lines running up its sides; giant
-blurred holographic advertisements in cyan and magenta reflected on the
-water; small boats and gondola taxis with lanterns. Fog, steam, light rays
-through the rain. Colour palette: blue-black and slate grey base, sodium
-amber and cold cyan accents, a tiny red light. Melancholic, quiet, lonely,
-noir atmosphere. Highly detailed environment, cinematic composition, rule of
-thirds, 16:9.
+Create a wide cinematic key-art illustration, 16:9 landscape, for a noir
+role-playing game called "Grey Meridian", set in London in the year 2081.
+
+MEDIUM AND STYLE
+Painterly digital illustration, like high-end film concept art or a
+moody graphic novel painted by hand. Visible, confident brush strokes and
+soft painted edges in the distance; sharper detail in the foreground.
+Not a photograph, not a 3D render, not anime, not a cartoon. Think of the
+atmosphere of classic 1980s science-fiction noir films and the painted
+matte paintings of that era, combined with modern concept-art lighting.
+
+TIME, WEATHER, ATMOSPHERE
+Deep night, heavy steady rain falling at a slight diagonal angle. The air is
+thick with mist and drifting steam. Rain streaks catch the light. Every
+surface is wet and reflective. Low, heavy clouds glow faintly from the
+city's light pollution. Quiet, lonely, melancholic mood: the city is huge
+and the person in it is small. No action, no explosions.
+
+CAMERA AND COMPOSITION
+Eye-level view from the south bank of the River Thames, looking north
+across the river. Slightly wide lens. Rule of thirds: the lone figure on
+the lower left third, the giant tower on the right third. Clear depth in
+three layers: foreground (south bank), middle ground (the river), background
+(the drowned city and the tower).
+
+FOREGROUND: THE SOUTH BANK
+- A row of old Victorian red-brick railway arches, soot-stained and wet,
+  partly flooded with ankle-deep black water.
+- Inside one arch, a small noodle stall with steam rising from pots, a
+  hand-painted sign (no readable text), strings of warm bulbs and paper
+  lanterns. Two or three silhouetted customers on stools wearing raincoats
+  and cloth filter masks.
+- Inside another arch, the glowing window of a tiny traditional British pub,
+  warm amber light through old glass.
+- A classic red British telephone box, rusted and faded towards green,
+  standing in the water, its interior light flickering.
+- Thick black cables hang between the arches. A small holographic police
+  notice flickers in cyan above a doorway.
+- Wide, worn stone steps lead from the arches straight down into the river.
+
+THE MAIN FIGURE
+A single police officer stands on the stone steps with their back mostly to
+the viewer, three-quarter rear view, face not visible. Gender-neutral build.
+Long, dark, heavy waterproof police coat reaching below the knees, with thin
+faint reflective strips on the sleeves and back, collar turned up. Holding
+an old black umbrella slightly tilted. Rain bouncing off the umbrella. The
+figure looks out across the river at the tower. A faint amber light from
+the arches rims the edge of the coat. The figure is small in the frame,
+about one sixth of the image height.
+
+MIDDLE GROUND: THE RIVER
+The Thames is wide, black and glossy, with rain rings across its surface.
+Long, smeared reflections of the city's lights stretch across the water in
+amber, cyan and magenta. A few small boats and narrow gondola-like water
+taxis glide on the river, each with a single hanging lantern. Floating
+debris. Low mist hangs over the water.
+
+BACKGROUND: THE DROWNED CITY
+- The old London skyline, flooded up to the lower floors: Georgian stone
+  buildings and Victorian rooftops rising out of the water, with lit windows
+  only on their upper floors. Makeshift walkways and rope bridges between
+  buildings.
+- THE MERIDIAN NEEDLE: one colossal, monolithic corporate skyscraper of dark
+  smoked glass and black stone, far taller than anything else, rising
+  straight up into the clouds and vanishing into them. At its base, visible
+  through the glass like a museum object, the famous dome of St Paul's
+  Cathedral sits enclosed inside the tower. Thin, precise cyan light lines
+  run vertically up the edges of the tower. A small cluster of red aircraft
+  warning lights near where it enters the clouds.
+- Brutalist concrete megastructures and towers of stacked housing in the
+  distance, dotted with tiny lit windows.
+- Two or three enormous, softly blurred holographic advertisements floating
+  between buildings: a calm, serene giant face of a woman looking down, and
+  abstract shapes, in cyan and magenta. No readable text on them.
+- A flying vehicle with small lights crossing far in the distance, tiny.
+
+LIGHT AND COLOUR
+Base palette: blue-black, deep navy, wet slate grey, charcoal.
+Accent 1: warm sodium amber and orange (old London, the arches, the pub,
+human warmth), concentrated on the left side of the image.
+Accent 2: cold cyan and teal (the corporation, the tower, screens),
+concentrated on the right side of the image.
+Accent 3: a few very small touches of deep red (warning lights, the
+telephone box).
+Strong contrast between warm left and cold right. Soft volumetric light rays
+through the rain and mist. Deep but readable shadows: details stay visible.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers, logos or signatures anywhere. No other
+people in focus except the officer. No bright daylight, no sun, no blue sky.
+No cheerful mood. No cartoon or anime style. No frame or border.
 ```
+
+### Shorter version (for Midjourney or tools with a length limit)
+
+```
+cinematic key art, painterly concept art, visible brush strokes, London 2081
+at night in heavy rain, view from the flooded south bank of the Thames:
+Victorian red-brick railway arches with a steaming noodle stall and a warm
+amber pub window, a rusted red telephone box standing in black water, a lone
+police officer in a long dark raincoat with faint reflective strips holding
+an umbrella on stone steps leading into the river, back to viewer; across
+the black glossy river a drowned Georgian skyline, and a colossal dark glass
+corporate tower rising into the clouds with the dome of St Paul's enclosed
+inside its base, thin cyan light lines, giant blurred holograms in cyan and
+magenta, lantern-lit water taxis, mist, volumetric light through rain,
+blue-black and slate palette, warm amber left, cold cyan right, tiny red
+lights, melancholic noir, no text
+--ar 16:9 --style raw
+```
+
+### Tips for the image tool
+
+- **ChatGPT / Gemini:** paste the long prompt. If something is wrong, ask for
+  a change in plain words, e.g. *"Keep everything, but make the tower taller
+  and the dome more visible inside it."*
+- **Midjourney:** use the short version. When you have the master, add
+  `--sref <link to master>` to all later prompts.
+- **Stable Diffusion / Flux:** use the long prompt and the negative prompt
+  below, CFG around 5–7.
+- If the dome inside the tower comes out strange, generate without it first
+  and then ask for it as an edit.
 
 ### Negative prompt (if the tool has one)
 
