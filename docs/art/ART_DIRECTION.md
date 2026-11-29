@@ -515,6 +515,10 @@ Match the style, framing and lighting of the reference image.
   like one set.
 - Make 4–8 versions of each and keep the one that looks most like the
   same painter made all of them.
+- The reference image can "leak" details such as clothing or rank
+  insignia into the new portrait. If something is copied that should not be,
+  name it in the prompt's *MUST NOT CONTAIN* part (as the player template
+  does for rank insignia).
 - **Style reference:** use the finished Okafor-Lyle portrait
   (`public/assets/por_okafor_lyle.jpg`) as the reference image for every
   other portrait, not the master image. The line *"Match the style,
@@ -846,9 +850,12 @@ distant amber and cyan city lights.
 
 CHARACTER
 [SUBJECT]
-They are a new police constable in a run-down, corporate-owned police force.
-They wear a long dark police raincoat with thin reflective strips on the
-shoulders, the collar turned up, rain drops on the fabric and in the hair.
+They are a brand-new probationary police constable, the lowest rank, in a
+run-down, corporate-owned police force.
+They wear a plain, long dark police raincoat with the collar turned up and
+two thin reflective strips around the upper sleeves only. The shoulders are
+completely plain: no epaulettes, no rank insignia, no badges, no pins, no
+stripes or piping on the shoulders. Rain drops on the fabric and in the hair.
 Calm, neutral, slightly guarded expression, as if they are not sure the
 memories in their head are their own.
 
@@ -859,9 +866,14 @@ drops catching both.
 MOOD
 Tired, determined, alone in a big city.
 
+REFERENCE IMAGE
+Use the reference image only for the painting style, framing and lighting.
+Do not copy the person, the clothing, the rank insignia or the background
+details from it.
+
 MUST NOT CONTAIN
-No readable text, letters, numbers or logos. No cartoon or anime style.
-No frame.
+No rank insignia, epaulettes or shoulder badges. No readable text, letters,
+numbers or logos. No cartoon or anime style. No frame.
 
 Match the style, framing and lighting of the reference image.
 ```
