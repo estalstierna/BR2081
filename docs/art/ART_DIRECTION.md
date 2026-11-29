@@ -31,7 +31,7 @@ it, with the master image as a **style reference**.
 ## 2. The master image
 
 Generate this first. Make 4–8 versions, choose the best one, and save it as
-`assets/art/master.png`. Use the widest format the tool allows (16:9).
+`public/assets/master.png`. Use the widest format the tool allows (16:9).
 
 ### Master prompt (detailed, for ChatGPT / DALL·E, Gemini, Flux, Ideogram)
 
@@ -217,7 +217,21 @@ If the tool supports a style reference / image reference, give it
 | `por_varley.png` | Portrait of a white British man in his forties, police sergeant, stubble, crooked friendly smile, scar on eyebrow, rain-damp hair, raincoat with reflective strips. |
 | `por_wren.png` | Portrait of a young woman of South Asian descent, a replicant nurse, calm gentle face, a small red serial number tattoo under her left eye, scrubs under a worn cardigan, cyan clinic light. |
 | `por_pryce.png` | Portrait of a polished corporate man in his thirties, perfect hair, thin smile, expensive dark suit with a subtle cyan pin, cold light. |
+| `por_bisi.png` | Portrait of a Nigerian-British woman in her sixties, a street-food cook, headwrap, reading glasses pushed up, shrewd warm eyes, apron over a quilted coat, steam and amber lantern light. |
+| `por_moll.png` | Portrait of a young woman in her twenties with a gentle, frightened face, a scarf pulled down from her face, a raw shiny burn under her left eye covered by a small clinic dressing, wet hair, river-night cyan light. |
+| `por_cutter.png` | Portrait of a thin weathered man in his fifties, a smuggler boatman, dark oilskin hood, stubble, watchful eyes, a lantern glow from below, mist. |
+| `por_dougie.png` | Portrait of an old white British pub landlord in his seventies, big moustache, rolled sleeves, a bar towel over one shoulder, warm amber pub light, dark wood. |
+| `por_crane.png` | Portrait of a tall gaunt man in his forties, an elite replicant hunter, close-cropped grey hair, pale eyes, immaculate long grey coat, no expression, cold cyan rim light. |
 | `por_player_01` … `por_player_08` | Eight player portraits: police officers of different ages, genders and ethnicities, wearing a police raincoat, neutral expression, same lighting and framing on each. |
+
+### Where to put the images
+
+Save each image in the folder **`public/assets/`** in the repository, with
+exactly the file name in the tables above (e.g. `public/assets/por_wren.png`).
+The master image goes in as `public/assets/master.png` and becomes the title
+screen. You can upload files on github.com: open the folder, click
+**Add file → Upload files**. The game picks them up automatically; until
+then it shows drawn placeholders.
 
 ### Tips
 
