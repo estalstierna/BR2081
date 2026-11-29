@@ -4,12 +4,12 @@
 const base = import.meta.env.BASE_URL + "assets/";
 
 export const BACKGROUND_FILES: Record<string, string> = {
-  bunk: "bg_capsule_bunk.png",
-  station: "bg_lambeth_station.png",
-  market: "bg_arches_market.png",
-  clinic: "bg_night_clinic.png",
-  pub: "bg_drowned_duck_pub.png",
-  steps: "bg_river_steps.png",
+  bunk: "bg_capsule_bunk.jpg",
+  station: "bg_lambeth_station.jpg",
+  market: "bg_arches_market.jpg",
+  clinic: "bg_night_clinic.jpg",
+  pub: "bg_drowned_duck_pub.jpg",
+  steps: "bg_river_steps.jpg",
 };
 
 export const PORTRAIT_FILES: Record<string, string> = {

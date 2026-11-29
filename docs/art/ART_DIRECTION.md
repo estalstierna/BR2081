@@ -855,9 +855,10 @@ then it shows drawn placeholders.
 - Keep **the same framing** for all portraits (same crop, same lighting).
 - If a portrait comes out with the wrong mood, ask for a change in plain
   words, e.g. *"Same person, same light, but more tired and less smiling."*
-- Save images as **PNG** with exactly the names above. Shrink them to about
-  1920 px wide for backgrounds and about 768 px for portraits, to keep the
-  game fast. (Phones' built-in photo editors can resize.)
+- The easiest way: **send the images to Claude in the chat**. Claude names
+  them, shrinks them to JPG (about 350 kB each) and puts them in the game.
+  The file names above end in `.png`; in the game the backgrounds and the
+  master image are stored as `.jpg` (see `public/assets/README.md`).
 - Extra expressions (angry, sad, scared) are planned for a later version.
   Save good extra versions if you get them, e.g. `por_wren_sad.png`, but the
   game does not use them yet.
