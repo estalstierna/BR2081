@@ -228,9 +228,9 @@ describe("step 1: jobs, standoff, promotion", () => {
     g.strict = true;
     g.state.pendingScenes = [];
     g.state.phase = 2;
+    g.state.player.attrs.nerve = 5; // one good talk is enough
     g.startScene("job_knife");
     expect(g.dialogue?.standoff?.opp.id).toBe("mugger");
-    g.standoffAct("talk");
     g.standoffAct("talk");
     expect(g.dialogue?.standoff?.outcome).toBe("talked");
     g.finishStandoff();

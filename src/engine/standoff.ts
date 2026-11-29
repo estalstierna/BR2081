@@ -2,7 +2,7 @@
 // Ink starts one with a line tagged  #standoff:<opponent>><knot.stitch>
 // and the result is passed back to that stitch in the Ink variable standoff_result.
 import { OPPONENTS, type Opponent } from "../content/opponents";
-import { changeNeed, checkChance, clamp, rollCheck } from "./game";
+import { changeNeed, checkChance, clamp, random, rollCheck } from "./game";
 import type { GameState, Skill } from "./types";
 
 export type StandoffAction = "talk" | "threaten" | "cover" | "aim" | "shoot" | "rush" | "flee";
@@ -73,7 +73,7 @@ export function enemyHitChance(st: StandoffState) {
 }
 
 /** Plays one round. Returns lines describing what happened. */
-export function standoffRound(s: GameState, st: StandoffState, action: StandoffAction, rand: Rand = Math.random): string[] {
+export function standoffRound(s: GameState, st: StandoffState, action: StandoffAction, rand: Rand = random): string[] {
   if (st.outcome) return [];
   const out: string[] = [];
   const a = standoffActions(st).find((x) => x.id === action);

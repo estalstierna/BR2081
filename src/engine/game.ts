@@ -15,6 +15,8 @@ let rng: Rng = Math.random;
 export function setRng(r: Rng) {
   rng = r;
 }
+/** The game's dice. Everything random goes through this. */
+export const random = () => rng();
 
 export interface NewGameOptions {
   name: string;
