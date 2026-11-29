@@ -960,6 +960,287 @@ Reference image: `master.jpg`.
 |---|---|
 | `map_london.png` | Top-down stylised map of London as a dark, painted city map, the Thames as a black glossy river, districts as glowing shapes, a giant tower in the City, flooded areas in the east shown as water with tower tops. Minimal, no text. (For v0.2, when more districts arrive.) |
 
+### 4.5 New in v0.1.1: patrol jobs
+
+Characters from the patrol jobs and the flat you can move to after your first
+promotion. Use the Okafor-Lyle portrait as reference for the portraits.
+
+#### `por_pip.png`: Pip, the market kid
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking up at
+the viewer warily. Dark background with blurred market lanterns and steam.
+
+CHARACTER
+A thin girl of about ten, human, born in the South London slums. Grubby
+face, sharp clever eyes, chapped lips, short choppy dark-blonde hair under the
+hood of a much-too-big grey hoodie. One sleeve is torn. She clutches the
+hood's drawstrings with a small dirty hand.
+
+LIGHT
+Warm amber lantern light from the left, cold cyan rim light from the
+right. Rain drops on the hood.
+
+MOOD
+Defiant, hungry, ready to run. A survivor, not a victim.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
+```
+
+#### `por_ox.png`: Ox, the M2 Porter
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking down
+and slightly away from the viewer. Dark background with wet brick and gantries.
+
+CHARACTER
+A huge, broad man who looks about forty: an artificial human built for
+heavy dock labour, but fully human in appearance. Shaved head, heavy brow,
+kind and very tired brown eyes, a broken nose. Under his left eye, a small
+line of tiny red tattooed marks like a serial code (not legible). Faded
+orange work overalls over a thermal shirt, a dock worker's hook on a strap
+over one shoulder.
+
+LIGHT
+Cold cyan light from a torch on the right, a faint warm amber glow from
+the left. Rain on his scalp and shoulders.
+
+MOOD
+Gentle, obedient, frightened of breaking a rule. Strength he is not
+allowed to use.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
+```
+
+#### `por_doyle.png`: Harry Doyle, Guild docker
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, glaring
+straight at the viewer. Dark background with blurred railway arches.
+
+CHARACTER
+A white British dock worker in his late forties, thick neck, heavy jaw,
+broken veins on the cheeks, cropped greying ginger hair, a split lip.
+A worn waxed union jacket with a small embroidered union badge of two
+clasped hands (no text), a flat cap pushed back.
+
+LIGHT
+Warm amber light from the left, cold cyan rim light from the right.
+
+MOOD
+Angry, proud, frightened for his job and his family. Not a villain:
+a man with nowhere to put his anger.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
+```
+
+#### `por_kaur.png`: Mrs Kaur, the worried mother
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking
+pleadingly past the viewer. Dark background with market steam.
+
+CHARACTER
+A Punjabi-British woman in her late forties, tired face, dark circles
+under her eyes, grey streaks in black hair tied back under a damp dupatta.
+She holds a small cheap plastic photo against her chest. A worn padded coat.
+
+LIGHT
+Warm amber lantern light from the left, faint cyan rim from the right.
+
+MOOD
+Worry, exhaustion, stubborn love.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
+```
+
+#### `por_dev.png`: Dev Kaur, wants to go off-world
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking
+defiantly at the viewer. Dark pub background with brass and amber lamps.
+
+CHARACTER
+A thin Punjabi-British young man of nineteen, sharp cheekbones, a faint
+moustache he is proud of, wet black hair pushed back. A cheap jacket
+with a bright, glossy off-world recruitment pin (abstract planet shape,
+no text).
+
+LIGHT
+Warm amber pub light from the left, cold cyan glow from a tablet below.
+
+MOOD
+Hope, impatience, about to make a terrible decision.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
+```
+
+#### `por_sallow.png`: Mr Sallow, Meridian Housing bailiff
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking down
+at something below the frame. Dark background with a stairwell.
+
+CHARACTER
+A thin, pale, balding man in his fifties, rimless glasses, pinched mouth.
+A grey waterproof suit, a corporate lanyard with a blank cyan card, a
+clipboard held against his chest.
+
+LIGHT
+Cold cyan light, almost no warm light.
+
+MOOD
+Bored, precise, untouched by anything. Paperwork as a weapon.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
+```
+
+#### `por_mugger.png`: The masked man
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, eyes locked on
+the viewer. Dark background, rain, the edge of a railway arch.
+
+CHARACTER
+A man in his twenties whose face is hidden behind a dirty cloth filter
+mask and a dark hood; only wide, desperate, bloodshot eyes are visible.
+A long kitchen knife held up near his face, catching the light.
+
+LIGHT
+Harsh warm amber light from below and left, cold cyan rim from the right.
+
+MOOD
+Desperate and dangerous. More frightened than you are.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
+```
+
+#### `por_heavy.png`: Bill, the Tide heavy
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking at the
+viewer without expression. Background of black river and mist.
+
+CHARACTER
+A big, bearded smuggler in his thirties, shaved head, a tattooed wave on
+his neck (no text), a heavy dark oilskin and a thick rope over one shoulder.
+A knife handle at his chest.
+
+LIGHT
+Warm lantern light from below, cold cyan rim from behind.
+
+MOOD
+Calm, patient, paid to be frightening.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
+```
+
+#### `bg_flat.png`: your flat on Roupell Street
+
+```
+Wide 16:9 environment illustration for a noir role-playing game set in
+London in 2081. Painterly digital illustration, moody graphic-novel concept
+art, visible brush strokes, not a photo, not 3D, not anime.
+
+SUBJECT
+A small one-room flat on the first floor of an old Victorian brick terrace
+in South London. Seen from the door, slightly wide lens.
+
+DETAILS
+- A real double bed with a heavy wool blanket, a small kitchenette with a
+  two-ring stove, a dented kettle and a few real plates.
+- A tall sash window that opens, rain on old glass, and outside a wet
+  cobbled street with gas-style lamps and the dark terrace opposite.
+- An old cast-iron radiator, a worn armchair by the window, a shelf with a
+  few books and one small empty space for a keepsake.
+- A long dark police raincoat on a hook by the door, a filter mask beside it.
+- Peeling wallpaper with a faded floral pattern, a damp stain in one corner.
+
+LIGHT AND MOOD
+Evening. A warm amber table lamp, cold cyan light from the street through
+the window. For the first time, a place that feels like home. Quiet,
+tired, a little hopeful.
+
+COLOUR
+Blue-black and slate base, warm amber dominant inside, cyan from outside.
+
+COMPOSITION
+Keep the bed, window and armchair in the middle band. The bottom-left
+corner stays dark and simple. No people.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No people. No daylight.
+No cartoon style. No frame or border.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: `master.jpg`.
+
 ### Where to put the images
 
 Save each image in the folder **`public/assets/`** in the repository, with

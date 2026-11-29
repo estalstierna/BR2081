@@ -2,7 +2,9 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { compileStory, readStorySource } from "../build/inkPlugin";
 import { availableActions, LOCATIONS, peopleHere } from "../src/content/locations";
 import { Game } from "../src/engine/controller";
-import { checkChance, newGame, passTime, setRng, sleep, type NewGameOptions } from "../src/engine/game";
+import { addMerit, checkChance, newGame, passTime, promote, rent, setRng, sleep, wage, type NewGameOptions } from "../src/engine/game";
+import { standoffActions, standoffRound, startStandoff } from "../src/engine/standoff";
+import { JOBS, takeJob } from "../src/content/jobs";
 
 let json = "";
 beforeAll(() => {
@@ -84,7 +86,7 @@ describe("rules", () => {
 });
 
 describe("full play-throughs with random choices", () => {
-  for (let seed = 1; seed <= 25; seed++) {
+  for (let seed = 1; seed <= 40; seed++) {
     it(`seed ${seed} runs without errors`, () => {
       const rnd = seeded(seed);
       setRng(rnd);
@@ -98,8 +100,17 @@ describe("full play-throughs with random choices", () => {
       g.runPending();
       const trail: string[] = [];
       try {
-      for (let step = 0; step < 400 && !g.state.gameOver; step++) {
+      for (let step = 0; step < 700 && !g.state.gameOver; step++) {
         if (g.dialogue) trail.push(g.currentScene + " " + (g.dialogue.lines.at(-1)?.text ?? "").slice(0, 50));
+        if (g.dialogue?.standoff) {
+          const st = g.dialogue.standoff;
+          if (st.outcome) g.finishStandoff();
+          else {
+            const acts = standoffActions(st);
+            g.standoffAct(acts[Math.floor(rnd() * acts.length)].id);
+          }
+          continue;
+        }
         if (g.dialogue) {
           if (g.dialogue.choices.length) {
             const c = g.dialogue.choices[Math.floor(rnd() * g.dialogue.choices.length)];
@@ -168,5 +179,113 @@ describe("full play-throughs with random choices", () => {
     finish();
     expect(g.state.flags.case_resolved).toBe(true);
     setRng(Math.random);
+  });
+});
+
+describe("step 1: jobs, standoff, promotion", () => {
+  /** Plays a scene to the end with random choices and random standoff actions. */
+  function playOut(g: Game, rnd: () => number) {
+    for (let i = 0; i < 200 && g.dialogue && !g.state.gameOver; i++) {
+      const d = g.dialogue;
+      if (d.standoff) {
+        if (d.standoff.outcome) g.finishStandoff();
+        else {
+          const acts = standoffActions(d.standoff);
+          g.standoffAct(acts[Math.floor(rnd() * acts.length)].id);
+        }
+      } else if (d.choices.length) g.choose(d.choices[Math.floor(rnd() * d.choices.length)].index);
+      else g.closeDialogue();
+    }
+  }
+
+  for (const job of JOBS) {
+    it(`${job.id} plays to the end with many random paths`, () => {
+      for (let seed = 1; seed <= 30; seed++) {
+        const rnd = seeded(seed * 7 + job.id.length);
+        setRng(rnd);
+        const g = new Game(newGame(opts), json);
+        g.strict = true;
+        g.state.pendingScenes = [];
+        g.state.flags.case_active = true;
+        g.state.phase = job.phases[0];
+        const money = g.state.player.money;
+        const day = g.state.day;
+        g.startScene(job.id);
+        playOut(g, rnd);
+        expect(g.dialogue).toBeNull();
+        // A job always takes time (or ends the game).
+        expect(g.state.day * 4 + g.state.phase > day * 4 + job.phases[0] || !!g.state.gameOver).toBe(true);
+        expect(typeof g.state.player.money).toBe("number");
+        void money;
+      }
+      setRng(Math.random);
+    });
+  }
+
+  it("standoff outcomes come back into Ink", () => {
+    setRng(() => 0); // every check succeeds, the enemy never hits
+    const g = new Game(newGame(opts), json);
+    g.strict = true;
+    g.state.pendingScenes = [];
+    g.state.phase = 2;
+    g.startScene("job_knife");
+    expect(g.dialogue?.standoff?.opp.id).toBe("mugger");
+    g.standoffAct("talk");
+    g.standoffAct("talk");
+    expect(g.dialogue?.standoff?.outcome).toBe("talked");
+    g.finishStandoff();
+    expect(g.dialogue?.lines.some((l) => l.text.includes("knife clatters"))).toBe(true);
+    setRng(Math.random);
+  });
+
+  it("a shot ends a standoff with one opponent", () => {
+    const s = newGame(opts);
+    const st = startStandoff("mugger", "job_knife.after");
+    setRng(() => 0);
+    standoffRound(s, st, "shoot", () => 0.99);
+    expect(st.outcome).toBe("shot");
+    setRng(Math.random);
+  });
+
+  it("you can be beaten, but not killed without permadeath", () => {
+    const s = newGame(opts);
+    s.player.needs.health = 20;
+    const st = startStandoff("tide_heavy", "x");
+    setRng(() => 0.99); // every check fails
+    standoffRound(s, st, "cover", () => 0); // enemy always hits
+    standoffRound(s, st, "rush", () => 0);
+    expect(st.outcome).toBe("beaten");
+    expect(s.player.needs.health).toBeGreaterThan(0);
+    setRng(Math.random);
+  });
+
+  it("the duty board gives at most two jobs a day and none twice in a row", () => {
+    const s = newGame(opts);
+    s.flags.case_active = true;
+    s.phase = 2;
+    const a = takeJob(s, () => 0);
+    const b = takeJob(s, () => 0);
+    expect(a).toBeDefined();
+    expect(b).toBeDefined();
+    expect(a).not.toBe(b);
+    expect(takeJob(s, () => 0)).toBeUndefined();
+  });
+
+  it("promotion raises pay and offers a flat with better sleep and higher rent", () => {
+    const s = newGame(opts);
+    const pay = wage(s);
+    const oldRent = rent(s);
+    addMerit(s, 10);
+    expect(s.flags.promotion_ready).toBe(true);
+    promote(s);
+    expect(wage(s)).toBeGreaterThan(pay);
+    expect(s.flags.flat_offer).toBe(true);
+    const g = new Game(s, json);
+    g.travel("bunk");
+    g.state.player.money = 500;
+    g.doAction("move");
+    expect(g.state.flags.housing_flat).toBe(true);
+    expect(g.state.location).toBe("flat");
+    expect(rent(g.state)).toBeGreaterThan(oldRent);
   });
 });

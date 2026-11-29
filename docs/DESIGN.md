@@ -540,6 +540,7 @@ features easy.
 | 2026-11-29 | Origin: random start, moved by the player's answers, locked at end of Act II (4.3). |
 | 2026-11-29 | Movement: click-to-visit locations (6.3). |
 | 2026-11-29 | Tone and content rules (6.4). |
+| 2026-11-29 | v0.2 split in three steps. Step 1 built: duty board with 8 patrol jobs (max 2 a day, 4-day cooldown), the Standoff (talk, threaten, cover, aim, shoot, rush, back off; 4 rounds), shift pay by rank (₥55 + ₥15 per rank), a flat on Roupell Street offered at the first promotion (₥220 a week, better sleep). |
 
 ## 10. Open questions
 

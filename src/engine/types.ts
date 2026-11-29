@@ -55,6 +55,8 @@ export interface GameState {
   flags: Record<string, boolean>;
   evidence: string[];
   missedRent: number;
+  /** Day each patrol job was last taken (job id -> day). */
+  jobs?: Record<string, number>;
   /** Things done "once per day", reset every morning. */
   daily: Record<string, boolean>;
   log: LogEntry[];

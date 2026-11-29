@@ -3,12 +3,15 @@
 import { availableActions, doAction, locationById, peopleHere } from "../content/locations";
 import { log, SAVE_VERSION } from "./game";
 import { StoryRunner, type ChoiceView, type Line } from "./story";
+import { standoffRound, startStandoff, type StandoffAction, type StandoffState } from "./standoff";
 import type { GameState } from "./types";
 
 export interface Dialogue {
   lines: Line[];
   choices: ChoiceView[];
   done: boolean;
+  /** A Standoff in progress inside this scene. */
+  standoff?: StandoffState;
 }
 
 export const SAVE_PREFIX = "grey-meridian.save.";
@@ -66,6 +69,11 @@ export class Game {
       this.dialogue.lines.push(...lines);
       this.dialogue.choices = this.runner.choices();
       this.dialogue.done = this.runner.finished;
+      const so = lines.find((l) => l.standoff)?.standoff;
+      if (so && this.dialogue.done) {
+        this.dialogue.standoff = startStandoff(so.opp, so.continueAt);
+        this.dialogue.done = false;
+      }
     } catch (e) {
       if (this.strict) throw e;
       console.error(`Story error in "${this.currentScene}":`, e);
@@ -81,6 +89,31 @@ export class Game {
     const c = this.dialogue.choices.find((x) => x.index === index);
     if (c) this.dialogue.lines.push({ text: c.text, speaker: "you", note: false });
     this.runner.choose(index);
+    this.advance();
+  }
+
+  /** One round of a Standoff. */
+  standoffAct(action: StandoffAction) {
+    const st = this.dialogue?.standoff;
+    if (!st || st.outcome) return;
+    const out = standoffRound(this.state, st, action);
+    this.dialogue!.lines.push(...out.map((text) => ({ text, combat: true }) as Line));
+    this.changed();
+  }
+
+  /** After a Standoff: hand the result to Ink and carry on with the scene. */
+  finishStandoff() {
+    const d = this.dialogue;
+    const st = d?.standoff;
+    if (!d || !st?.outcome) return;
+    d.standoff = undefined;
+    if (this.state.gameOver) {
+      d.done = true;
+      this.changed();
+      return;
+    }
+    this.runner.setVar("standoff_result", st.outcome);
+    this.runner.start(st.continueAt);
     this.advance();
   }
 
@@ -142,6 +175,7 @@ export class Game {
     try {
       const s = JSON.parse(json) as GameState;
       if (!s || s.version !== SAVE_VERSION || !s.player) return null;
+      s.jobs ??= {};
       return s;
     } catch {
       return null;

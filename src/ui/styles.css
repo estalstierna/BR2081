@@ -333,6 +333,23 @@ h3 { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: v
 }
 .dialogue { position: relative; }
 .m-only { display: none; }
+
+/* standoff */
+.combat { font-family: var(--mono); font-size: 13px; color: #e8c9a0; border-left: 2px solid var(--red); padding-left: 10px; }
+.standoff { display: grid; gap: 10px; }
+.so-head { display: flex; justify-content: space-between; align-items: baseline; }
+.so-title { color: var(--red); letter-spacing: 0.25em; font-weight: 600; font-size: 12px; }
+.so-bars { display: grid; gap: 5px; }
+.so-bar { display: grid; grid-template-columns: 110px 1fr; gap: 8px; align-items: center; font-size: 11px; color: var(--muted); }
+.so-bar .track { height: 6px; background: var(--bg); border: 1px solid var(--line); }
+.so-bar .track i { display: block; height: 100%; background: var(--amber); transition: width 0.4s; }
+.so-bar .track.red i { background: var(--red); }
+.so-status { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); }
+.so-actions { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px; }
+.so-action { display: grid; gap: 3px; align-content: start; padding: 8px 10px; }
+.so-action strong { font-weight: 600; }
+.so-action .check-tag { justify-self: start; }
+.so-action.danger strong { color: var(--red); }
 .bottom-nav { display: none; }
 .check-tag { color: var(--cyan); font-size: 11px; border: 1px solid var(--cyan-dim); padding: 0 6px; border-radius: 2px; white-space: nowrap; }
 .monitor { width: 100%; border: 1px solid var(--cyan-dim); padding: 8px; font-size: 10px; color: var(--cyan); background: #061214; }
@@ -438,4 +455,8 @@ h3 { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: v
   .choices { padding: 10px 12px calc(12px + env(safe-area-inset-bottom)); max-height: 52vh; gap: 8px; background: rgba(7, 9, 13, 0.9); }
   .choice { font-size: 14px; padding: 12px 12px 12px 8px; }
   .choice.end { padding: 14px; font-size: 15px; }
+  .so-actions { grid-template-columns: 1fr 1fr; }
+  .so-action { padding: 8px; }
+  .so-action .small { display: none; }
+  .so-bar { grid-template-columns: 96px 1fr; }
 }

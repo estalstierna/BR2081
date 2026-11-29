@@ -13,6 +13,10 @@ export interface Line {
   voice?: string; // skill voice, e.g. "empathy"
   note?: boolean; // system note, e.g. a check result
   monitor?: { pulse: number; pupil: number; flush: number };
+  /** A line from a Standoff round. */
+  combat?: boolean;
+  /** Starts a Standoff: opponent id and the Ink path to continue at. */
+  standoff?: { opp: string; continueAt: string };
 }
 
 export interface ChoiceView {
@@ -126,6 +130,10 @@ export class StoryRunner {
     this.story.ChoosePathString(knot);
   }
 
+  setVar(name: string, value: string | number | boolean) {
+    this.story.variablesState.$(name, value);
+  }
+
   /** Runs until the next choice or the end. */
   continue(): Line[] {
     const lines: Line[] = [];
@@ -138,6 +146,10 @@ export class StoryRunner {
       for (const tag of this.story.currentTags ?? []) {
         const [k, v = ""] = tag.split(":").map((x) => x.trim());
         if (k === "speaker") line.speaker = v;
+        else if (k === "standoff") {
+          const [opp, continueAt] = v.split(">").map((x) => x.trim());
+          line.standoff = { opp, continueAt };
+        }
         else if (k === "voice") line.voice = v;
         else if (k === "monitor") {
           const m: Record<string, number> = {};

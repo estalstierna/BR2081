@@ -77,6 +77,14 @@ export function log(s: GameState, text: string, kind?: "good" | "bad" | "info") 
 
 export const price = (s: GameState, base: number) => Math.round(base * DIFFICULTY[s.difficulty].price);
 
+/** Pay for one shift, by rank. */
+export const wage = (s: GameState) => 55 + 15 * s.player.rank;
+
+/** Weekly rent for where you live now. */
+export const rent = (s: GameState) => price(s, s.flags["housing_flat"] ? FLAT_RENT : RENT);
+export const FLAT_RENT = 220;
+export const FLAT_DEPOSIT = 100;
+
 export function changeNeed(s: GameState, need: Need, amount: number) {
   s.player.needs[need] = clamp(s.player.needs[need] + amount, 0, 100);
 }
@@ -115,7 +123,13 @@ export function promote(s: GameState): boolean {
   if (next >= RANKS.length) return false;
   s.player.rank = next;
   s.flags["promotion_ready"] = false;
-  log(s, `Promoted to ${RANKS[next]}.`, "good");
+  log(s, `Promoted to ${RANKS[next]}. Your shift pay is now ₥${wage(s)}.`, "good");
+  if (!s.flags["housing_flat"] && !s.flags["flat_offer"]) {
+    s.flags["flat_offer"] = true;
+    log(s, "Meridian Housing offers you a flat on Roupell Street. See your capsule.", "info");
+  }
+  // Maybe ready for the next one already.
+  addMerit(s, 0);
   return true;
 }
 
@@ -155,7 +169,7 @@ function decayOnePhase(s: GameState, asleep: boolean) {
   const d = DIFFICULTY[s.difficulty].decay;
   const n = s.player.needs;
   changeNeed(s, "hunger", -(asleep ? 4 : 9) * d);
-  if (asleep) changeNeed(s, "fatigue", 24);
+  if (asleep) changeNeed(s, "fatigue", s.flags["housing_flat"] ? 30 : 24);
   else changeNeed(s, "fatigue", -7 * d);
   if (!asleep && !s.player.hasMask) changeNeed(s, "lungs", -3 * d);
   if (asleep || s.player.hasMask) changeNeed(s, "lungs", 2);
@@ -184,6 +198,7 @@ export function passTime(s: GameState, phases: number, asleep = false) {
 export function sleep(s: GameState) {
   const toMorning = 4 - s.phase;
   passTime(s, toMorning, true);
+  if (s.flags["housing_flat"]) changeBaseline(s, 3);
   log(s, `You sleep. ${weekday(s.day)} morning, day ${s.day}.`, "info");
 }
 
@@ -195,16 +210,16 @@ function onNewDay(s: GameState) {
   // Weekly: rent and interest every Monday after the first.
   if (s.day > 1 && (s.day - 1) % 7 === 0) {
     s.player.debt = Math.round(s.player.debt * (1 + WEEKLY_INTEREST));
-    const rent = price(s, RENT);
-    if (changeMoney(s, -rent)) {
-      log(s, `Rent paid to Meridian Housing: ₥${rent}.`, "info");
+    const due = rent(s);
+    if (changeMoney(s, -due)) {
+      log(s, `Rent paid to Meridian Housing: ₥${due}.`, "info");
       s.missedRent = 0;
     } else {
       s.missedRent += 1;
-      s.player.debt += rent;
+      s.player.debt += due;
       changeRep(s, "meridian", -10);
       changeBaseline(s, -5);
-      log(s, `You couldn't pay rent. ₥${rent} added to your debt.`, "bad");
+      log(s, `You couldn't pay rent. ₥${due} added to your debt.`, "bad");
       if (s.missedRent >= 3) {
         s.gameOver = {
           title: "Evicted",

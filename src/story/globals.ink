@@ -36,6 +36,7 @@ EXTERNAL promote()
 EXTERNAL note(text)
 
 VAR asked = 0
+VAR standoff_result = ""
 
 -> DONE
 

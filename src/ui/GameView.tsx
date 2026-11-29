@@ -1,8 +1,8 @@
 // The main game screen.
 import { useState } from "react";
-import { availableActions, LOCATIONS, peopleHere } from "../content/locations";
+import { availableActions, peopleHere, shownLocations } from "../content/locations";
 import { ATTRIBUTES, CHARACTERS, DIFFICULTY, FACTIONS, PHASES, RANK_MERIT, RANKS, SKILLS } from "../content/world";
-import { CASE_DEADLINE_DAY, price, repWord, skillLevel, weekday } from "../engine/game";
+import { CASE_DEADLINE_DAY, price, rent, repWord, skillLevel, wage, weekday } from "../engine/game";
 import type { Game } from "../engine/controller";
 import type { Attribute, FactionId, GameState, Need, Skill } from "../engine/types";
 import { Img, Portrait, SceneArt } from "./Art";
@@ -69,7 +69,7 @@ function StatusPanel({ s }: { s: GameState }) {
             {RANKS[p.rank]} · {p.pronouns}
           </div>
           <div className="small">
-            Merit {p.merit}
+            Pay ₥{wage(s)} a shift · Merit {p.merit}
             {nextMerit !== undefined && <span className="muted"> / {nextMerit} for promotion</span>}
           </div>
         </div>
@@ -93,7 +93,7 @@ function StatusPanel({ s }: { s: GameState }) {
         </p>
       )}
       <p className="small muted">
-        {p.hasMask ? "Wearing a filter mask." : "No filter mask: the air is hurting your lungs."} Rent ₥{price(s, 140)} every Monday.
+        {p.hasMask ? "Wearing a filter mask." : "No filter mask: the air is hurting your lungs."} Rent ₥{rent(s)} every Monday.
       </p>
     </div>
   );
@@ -140,7 +140,8 @@ function LogPanel({ s }: { s: GameState }) {
   );
 }
 
-function MapFallback() {
+function MapFallback({ s }: { s: GameState }) {
+  const LOCATIONS = shownLocations(s);
   // Drawn map, used until map_bankside.jpg exists.
   return (
     <svg viewBox="0 0 100 100" className="map-svg" aria-hidden="true">
@@ -159,8 +160,8 @@ function DistrictMap({ game, onTravel }: { game: Game; onTravel?: () => void }) 
   const s = game.state;
   return (
     <div className="map" aria-label="Map of Bankside">
-      <Img src={mapUrl} alt="" className="map-img" fallback={<MapFallback />} />
-      {LOCATIONS.map((l) => (
+      <Img src={mapUrl} alt="" className="map-img" fallback={<MapFallback s={s} />} />
+      {shownLocations(s).map((l) => (
         <button
           key={l.id}
           className={"map-node" + (l.id === s.location ? " here" : "")}

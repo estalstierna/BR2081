@@ -10,6 +10,7 @@ export const BACKGROUND_FILES: Record<string, string> = {
   clinic: "bg_night_clinic.jpg",
   pub: "bg_drowned_duck_pub.jpg",
   steps: "bg_river_steps.jpg",
+  flat: "bg_flat.jpg",
 };
 
 export const PORTRAIT_FILES: Record<string, string> = {
@@ -22,6 +23,14 @@ export const PORTRAIT_FILES: Record<string, string> = {
   cutter: "por_cutter.jpg",
   dougie: "por_dougie.jpg",
   crane: "por_crane.jpg",
+  pip: "por_pip.jpg",
+  ox: "por_ox.jpg",
+  doyle: "por_doyle.jpg",
+  kaur: "por_kaur.jpg",
+  dev: "por_dev.jpg",
+  sallow: "por_sallow.jpg",
+  mugger: "por_mugger.jpg",
+  heavy: "por_heavy.jpg",
 };
 
 export const bgUrl = (loc: string) => (BACKGROUND_FILES[loc] ? base + BACKGROUND_FILES[loc] : null);

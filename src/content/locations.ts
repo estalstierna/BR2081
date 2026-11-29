@@ -1,7 +1,9 @@
 // Bankside: locations, what you can do there and who is around.
 import {
-  changeBaseline, changeNeed, changeMoney, changeRep, addMerit, log, passTime, price, sleep,
+  changeBaseline, changeNeed, changeMoney, changeRep, addMerit, log, passTime, price, sleep, wage,
+  FLAT_DEPOSIT, FLAT_RENT,
 } from "../engine/game";
+import { availableJobs, jobsToday, JOBS_PER_DAY, takeJob } from "./jobs";
 import type { GameState, Phase } from "../engine/types";
 
 export interface Action {
@@ -16,8 +18,8 @@ export interface Action {
   when?: (s: GameState) => boolean;
   /** Runs if the player can afford it. Return text for the log. */
   run?: (s: GameState) => string | void;
-  /** Ink knot to play instead of / after run. */
-  scene?: string;
+  /** Ink knot to play after run (or a function that picks one). */
+  scene?: string | ((s: GameState) => string | undefined);
   /** Once per day. */
   daily?: boolean;
 }
@@ -39,6 +41,8 @@ export interface Location {
   hue: number; // placeholder art colour
   actions: Action[];
   people: Person[];
+  /** Hidden from the map when false. */
+  shown?: (s: GameState) => boolean;
 }
 
 const DAY: Phase[] = [0, 1];
@@ -67,11 +71,25 @@ export const LOCATIONS: Location[] = [
     ],
     map: { x: 14, y: 73 },
     hue: 220,
+    shown: (s) => !s.flags["housing_flat"],
     actions: [
+      {
+        id: "move",
+        label: "Sign the lease for the flat on Roupell Street",
+        hint: `Deposit ₥${FLAT_DEPOSIT}, then ₥${FLAT_RENT} a week. Better sleep.`,
+        cost: FLAT_DEPOSIT,
+        when: (s) => !!s.flags["flat_offer"] && !s.flags["housing_flat"],
+        run: (s) => {
+          s.flags["housing_flat"] = true;
+          s.location = "flat";
+          return "You pack everything you own into one bag. It doesn't take long.";
+        },
+      },
       {
         id: "sleep",
         label: "Sleep until morning",
         phases: LATE,
+        when: (s) => !s.flags["housing_flat"],
         run: (s) => {
           sleep(s);
         },
@@ -81,10 +99,67 @@ export const LOCATIONS: Location[] = [
         label: "Rest for a while",
         hint: "Recover a little. Takes one phase.",
         time: 1,
+        when: (s) => !s.flags["housing_flat"],
         run: (s) => {
           changeNeed(s, "fatigue", 14);
           changeBaseline(s, 2);
           return "You lie on the bed and listen to the rain.";
+        },
+      },
+      {
+        id: "item",
+        label: "Hold your keepsake",
+        hint: "Steadies your Baseline. Once a day.",
+        daily: true,
+        when: (s) => !s.flags["housing_flat"],
+        scene: "keepsake",
+      },
+    ],
+    people: [],
+  },
+  {
+    id: "flat",
+    name: "Flat 3, Roupell Street",
+    short: "Your flat",
+    desc: [
+      "A real flat in an old terrace: one room, a kitchenette, a window that opens. Morning light, almost. The radiator knocks like a visitor.",
+      "Rain on a proper roof. Somebody downstairs is practising the trumpet, badly, and you find you don't mind.",
+      "The lamp makes the room warm. For the first time in a long time, the door locks from the inside and it feels like yours.",
+      "Quiet. The street outside is old brick and wet cobbles. You can hear the river if you open the window.",
+    ],
+    map: { x: 14, y: 73 },
+    hue: 30,
+    shown: (s) => !!s.flags["housing_flat"],
+    actions: [
+      {
+        id: "sleep",
+        label: "Sleep until morning",
+        hint: "A real bed. Better rest.",
+        phases: LATE,
+        run: (s) => {
+          sleep(s);
+        },
+      },
+      {
+        id: "rest",
+        label: "Rest for a while",
+        time: 1,
+        run: (s) => {
+          changeNeed(s, "fatigue", 18);
+          changeBaseline(s, 3);
+          return "You sit by the window and watch the rain run down the old glass.";
+        },
+      },
+      {
+        id: "cook",
+        label: "Cook a proper meal",
+        hint: "Cheaper than the market.",
+        cost: 8,
+        time: 1,
+        run: (s) => {
+          changeNeed(s, "hunger", 50);
+          changeBaseline(s, 2);
+          return "Synth rice, two real eggs, the last of the spring onions. It's the best thing you've eaten in weeks.";
         },
       },
       {
@@ -113,19 +188,27 @@ export const LOCATIONS: Location[] = [
       {
         id: "shift",
         label: "Work a shift",
-        hint: "Pay ₥55, +Merit. Tiring.",
+        hint: "Pay by rank, +Merit. Tiring.",
         time: 1,
         phases: DAY,
         when: (s) => !s.pendingScenes.includes("intro"),
         run: (s) => {
-          changeMoney(s, 55);
+          const pay = wage(s);
+          changeMoney(s, pay);
           addMerit(s, 1);
           changeNeed(s, "fatigue", -12);
           changeNeed(s, "hunger", -4);
           changeRep(s, "met", 1);
           const t = SHIFT_TEXTS[Math.floor(Math.random() * SHIFT_TEXTS.length)];
-          return `${t} (+₥55, +1 Merit)`;
+          return `${t} (+₥${pay}, +1 Merit)`;
         },
+      },
+      {
+        id: "duty",
+        label: "Take a job from the duty board",
+        hint: "A patrol job. Pay, Merit and trouble.",
+        when: (s) => !!s.flags["case_active"] && jobsToday(s) < JOBS_PER_DAY && availableJobs(s).length > 0,
+        scene: (s) => takeJob(s),
       },
       {
         id: "canteen",
@@ -304,6 +387,11 @@ export const LOCATIONS: Location[] = [
 
 export const locationById = (id: string) => LOCATIONS.find((l) => l.id === id) ?? LOCATIONS[0];
 
+export const shownLocations = (s: GameState) => LOCATIONS.filter((l) => !l.shown || l.shown(s));
+
+/** Where you live now. */
+export const homeId = (s: GameState) => (s.flags["housing_flat"] ? "flat" : "bunk");
+
 export function availableActions(s: GameState, loc: Location) {
   return loc.actions.filter(
     (a) => (!a.phases || a.phases.includes(s.phase)) && (!a.when || a.when(s)) && !(a.daily && s.daily[`${loc.id}.${a.id}`]),
@@ -327,5 +415,6 @@ export function doAction(s: GameState, loc: Location, a: Action): { ok: boolean;
   const text = a.run?.(s);
   if (text) log(s, text);
   if (a.time) passTime(s, a.time);
-  return { ok: true, scene: a.scene };
+  const scene = typeof a.scene === "function" ? a.scene(s) : a.scene;
+  return { ok: true, scene };
 }
