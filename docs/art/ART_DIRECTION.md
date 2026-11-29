@@ -198,8 +198,10 @@ If the tool supports a style reference / image reference, give it
 ## 4. Image list for v0.1
 
 Every prompt below is **complete**: copy one box and paste it. The style text
-from section 3 is already included. If your tool supports a style or image
-reference, give it `master.png` as well.
+from section 3 is already included. **Always upload a reference image** with
+the prompt: `master.jpg` for backgrounds, the Okafor-Lyle portrait for
+portraits. Every prompt ends with *"Match the style, framing and lighting of
+the reference image."*, and every new prompt written for this game must too.
 
 ### 4.1 Backgrounds
 
@@ -258,6 +260,8 @@ stays dark and simple (the bed's shadow). No people.
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No people. No daylight.
 No cartoon style. No frame or border.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `bg_lambeth_station.png`: Lambeth Station
@@ -305,6 +309,8 @@ corner stays dark (the shadow of a desk). No one in focus.
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos on signs, screens or files.
 No daylight. No cartoon style. No frame or border.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `bg_arches_market.png`: the Arches Market
@@ -351,6 +357,8 @@ fairly dark (puddle in shadow). No people in focus.
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No daylight. No cartoon style.
 No frame or border.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `bg_night_clinic.png`: the Night Clinic
@@ -394,6 +402,8 @@ corner stays dark and simple. No people.
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No blood or gore. No daylight.
 No cartoon style. No frame or border.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `bg_drowned_duck_pub.png`: the Drowned Duck
@@ -437,6 +447,8 @@ bottom-left corner stays dark (shadow of the floor). No one in focus.
 MUST NOT CONTAIN
 No readable text, letters, numbers, logos or brand names. No daylight.
 No cartoon style. No frame or border.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `bg_river_steps.png`: the River Steps
@@ -485,6 +497,8 @@ corner stays dark (the shadow of the steps). No people.
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No people. No daylight.
 No cartoon style. No frame or border.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 ### 4.2 Portraits
@@ -503,8 +517,9 @@ No cartoon style. No frame or border.
   same painter made all of them.
 - **Style reference:** use the finished Okafor-Lyle portrait
   (`public/assets/por_okafor_lyle.jpg`) as the reference image for every
-  other portrait, not the master image. Add the line *"Match the style,
-  framing and lighting of the reference image."* to the prompt.
+  other portrait, not the master image. The line *"Match the style,
+  framing and lighting of the reference image."* is already at the end of
+  every prompt.
 - Paste **only** the character's prompt. The negative prompt is only for
   tools with a separate negative field (Stable Diffusion, Leonardo); in
   ChatGPT or Gemini the *MUST NOT CONTAIN* part is enough.
@@ -539,6 +554,8 @@ Authority, exhaustion, integrity. A good person running a compromised system.
 
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `por_varley.png`: Sergeant Tom Varley
@@ -571,6 +588,8 @@ Funny, kind, reliable on the surface, with a secret underneath.
 
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `por_wren.png`: Wren, the night-clinic nurse
@@ -605,6 +624,8 @@ the neighbourhood and trusts almost no one.
 
 MUST NOT CONTAIN
 No readable text, letters or logos. No cartoon or anime style. No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `por_pryce.png`: Halloran Pryce, Meridian liaison
@@ -637,6 +658,8 @@ records about you.
 
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `por_bisi.png`: Auntie Bisi
@@ -668,6 +691,8 @@ Sees everything, says a lot, feeds everyone. Warmth with a hard edge.
 
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `por_moll.png`: Moll, the runaway Steward
@@ -702,6 +727,8 @@ Fear, dignity, exhaustion, hope. Not a victim and not a threat: a person.
 MUST NOT CONTAIN
 No gore. No readable text, letters, numbers or logos. No cartoon or anime
 style. No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `por_cutter.png`: Cutter, the Tide boatman
@@ -731,6 +758,8 @@ Quiet, practical, dangerous if needed. Does business, not favours.
 
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No cartoon style. No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `por_dougie.png`: Dougie, landlord of the Drowned Duck
@@ -762,6 +791,8 @@ leave.
 MUST NOT CONTAIN
 No readable text, letters, numbers, logos or brand names. No cartoon style.
 No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `por_crane.png`: Inspector Silas Crane, the Tallymen
@@ -793,6 +824,8 @@ the room, and he knows it.
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No weapons in frame. No cartoon
 style. No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 #### `por_player_01.png` … `por_player_08.png`: player portraits
@@ -829,6 +862,8 @@ Tired, determined, alone in a big city.
 MUST NOT CONTAIN
 No readable text, letters, numbers or logos. No cartoon or anime style.
 No frame.
+
+Match the style, framing and lighting of the reference image.
 ```
 
 | File | `[SUBJECT]` |
