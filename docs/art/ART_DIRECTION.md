@@ -197,32 +197,649 @@ If the tool supports a style reference / image reference, give it
 
 ## 4. Image list for v0.1
 
-### 4.1 Backgrounds (16:9, no people in focus)
+Every prompt below is **complete**: copy one box and paste it. The style text
+from section 3 is already included. If your tool supports a style or image
+reference, give it `master.png` as well.
 
-| File | Prompt (add the style text) |
+### 4.1 Backgrounds
+
+**Rules for all backgrounds**
+
+- Format **16:9**, as large as the tool allows (at least 1920 × 1080).
+- The game shows backgrounds as a **wide strip** (about 16:7), cutting a bit
+  off the top and bottom. Keep the important things in the **middle band**.
+- The name of the place is written over the **bottom-left corner**. Keep that
+  corner fairly dark and simple.
+- **No people in focus.** Characters are shown as portraits on top. Distant,
+  blurred silhouettes are fine where the prompt says so.
+- Same world as the master image: rain, wet surfaces, amber versus cyan.
+
+#### `bg_capsule_bunk.png`: your capsule
+
+```
+Wide 16:9 environment illustration for a noir role-playing game set in
+London in 2081. Painterly digital illustration, moody graphic-novel concept
+art, visible brush strokes, not a photo, not 3D, not anime.
+
+SUBJECT
+The inside of a tiny "capsule" apartment in a stacked housing block in
+South London: a space about two metres long and one and a half metres high,
+seen from the open doorway with a slightly wide lens.
+
+DETAILS
+- A narrow bed with a thin grey blanket, slightly unmade, along the left wall.
+- A curved, yellowed plastic ceiling with a faint water stain and one bare
+  LED strip, turned off.
+- A small shelf above the bed: a chipped mug, an electric kettle, a folded
+  towel, a cheap radio, and one small empty space as if something is often
+  placed there.
+- On a hook by the door: a long dark police raincoat with thin reflective
+  strips on the sleeves, still dripping. A cloth filter mask hangs beside it.
+- At the far end, a small square window streaked with rain. Through it, only
+  a few metres away, the wall of the opposite stack: rows of other capsule
+  windows, some lit warm amber, some cold blue, laundry on a gantry.
+- Outside, a huge neon advertisement (not readable) paints the ceiling with
+  cyan and pink light through the window.
+- Cables and a ventilation grille. Condensation on the walls.
+
+LIGHT AND MOOD
+Night. The only light is the cyan and pink neon from the window and a small
+warm amber glow from the radio's display. Cramped, lonely, but lived in.
+Quiet melancholy.
+
+COLOUR
+Blue-black and slate grey base, sodium amber and cold cyan accents, a touch
+of magenta from the neon.
+
+COMPOSITION
+Keep the main details in the middle horizontal band. The bottom-left corner
+stays dark and simple (the bed's shadow). No people.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No people. No daylight.
+No cartoon style. No frame or border.
+```
+
+#### `bg_lambeth_station.png`: Lambeth Station
+
+```
+Wide 16:9 environment illustration for a noir role-playing game set in
+London in 2081. Painterly digital illustration, moody graphic-novel concept
+art, visible brush strokes, not a photo, not 3D, not anime.
+
+SUBJECT
+The main open floor of an old Victorian London police station, built in the
+1880s and cheaply refitted by a powerful corporation. Seen from just inside
+the entrance at eye level.
+
+DETAILS
+- High ceilings with old plaster mouldings, cracked and water-stained.
+  Exposed cable trays and ventilation ducts bolted on later.
+- Tall arched Victorian windows on the right with rain running down them.
+  Through the glass, the blurred blue glow of an old-fashioned police lamp
+  outside.
+- Walls covered in cream and dark green glazed tiles up to waist height.
+- Rows of worn wooden desks with modern slim terminals glowing cyan.
+  Stacks of paper files (after a historic data collapse, paper matters again).
+- In the middle of the floor, a glass-walled office box for the chief
+  inspector, lit by one warm desk lamp.
+- Wet raincoats with reflective strips hanging on a row of brass hooks.
+  Umbrellas dripping into a bucket.
+- At the back, the iron bars of the holding cells in shadow.
+- A burnt pot of coffee on a hot plate, steam rising. A dead potted plant.
+- Two or three distant, blurred officer silhouettes at desks, out of focus.
+
+LIGHT AND MOOD
+Evening. The overhead lights are dimmed to save money. Pools of warm amber
+from desk lamps against the cold cyan of the screens. Tired, institutional,
+slightly crooked.
+
+COLOUR
+Blue-black and slate grey base, tiled green, sodium amber and cold cyan
+accents.
+
+COMPOSITION
+Keep the glass office and the desks in the middle band. The bottom-left
+corner stays dark (the shadow of a desk). No one in focus.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos on signs, screens or files.
+No daylight. No cartoon style. No frame or border.
+```
+
+#### `bg_arches_market.png`: the Arches Market
+
+```
+Wide 16:9 environment illustration for a noir role-playing game set in
+London in 2081. Painterly digital illustration, moody graphic-novel concept
+art, visible brush strokes, not a photo, not 3D, not anime.
+
+SUBJECT
+A crowded night market under the old Victorian brick railway arches near
+Waterloo, London. The camera looks along a row of arches with a slightly
+wide lens, at the height of a person.
+
+DETAILS
+- Soot-black red-brick arches, wet and shining, with rusty iron girders
+  above. An elevated railway line on top, a few lit train windows passing.
+- In the foreground on the left, a small noodle stall built into an arch:
+  a wooden counter, four stools, big steaming pots, ladles, bowls stacked,
+  hanging paper lanterns, a hand-painted sign (no readable text).
+- Further along: stalls selling second-hand filter masks hanging from the
+  roof like bats, old electronics, synthetic fruit, umbrellas, real spring
+  onions in a crate.
+- Strings of warm bulbs and coloured lanterns zig-zag between arches. Thick
+  black cables everywhere.
+- The ground is cobblestones with deep puddles reflecting all the lights.
+- Steam and smoke drifting through the scene.
+- Distant blurred crowd silhouettes in raincoats, hoods and cloth masks.
+  No faces in focus.
+
+LIGHT AND MOOD
+Evening, busy. Mostly warm: amber, orange and red lanterns, with cold cyan
+from a few screens and one holographic advert. Lively but tired, crowded but
+lonely.
+
+COLOUR
+Blue-black and slate base, dominant sodium amber and orange, small cyan
+accents, a little red.
+
+COMPOSITION
+Keep the stalls and arches in the middle band. The bottom-left corner stays
+fairly dark (puddle in shadow). No people in focus.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No daylight. No cartoon style.
+No frame or border.
+```
+
+#### `bg_night_clinic.png`: the Night Clinic
+
+```
+Wide 16:9 environment illustration for a noir role-playing game set in
+London in 2081. Painterly digital illustration, moody graphic-novel concept
+art, visible brush strokes, not a photo, not 3D, not anime.
+
+SUBJECT
+An improvised, unlicensed medical clinic inside a single brick railway arch
+in South London. Seen from the entrance, looking into the curved arch.
+
+DETAILS
+- A curved red-brick ceiling, painted white long ago, now peeling. A
+  half-raised metal shutter at the entrance with rain falling beyond it.
+- Three or four hospital beds separated by pale green curtains on rails,
+  some drawn, some open. Folded blankets.
+- A mix of old and new equipment side by side: an old steel trolley, a
+  modern cyan-glowing monitor, an oxygen bottle, an IV stand, a
+  second-hand scanner held together with tape.
+- A sterilising tray with instruments on a small table.
+- A kettle on a camping stove, steaming, and a few mismatched mugs.
+- A handwritten paper sign taped to the brick (no readable text).
+- One warm lamp with a fabric shade hanging low over a treatment chair in
+  the middle, the brightest point of the image.
+- Rain dripping through one crack into a bucket.
+
+LIGHT AND MOOD
+Night. Warm amber from the hanging lamp, soft cyan from the monitors.
+Calm, quiet, caring, tired. A safe place in a hard city.
+
+COLOUR
+Blue-black and slate base, warm amber in the centre, cool cyan and pale
+green accents.
+
+COMPOSITION
+Keep the lamp and the treatment chair in the middle band. The bottom-left
+corner stays dark and simple. No people.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No blood or gore. No daylight.
+No cartoon style. No frame or border.
+```
+
+#### `bg_drowned_duck_pub.png`: the Drowned Duck
+
+```
+Wide 16:9 environment illustration for a noir role-playing game set in
+London in 2081. Painterly digital illustration, moody graphic-novel concept
+art, visible brush strokes, not a photo, not 3D, not anime.
+
+SUBJECT
+The inside of a traditional London pub built in 1832, whose ground floor
+has been flooded for decades. The pub now lives on its first floor. Seen
+from near the window that is used as the entrance.
+
+DETAILS
+- Dark wood panelling, a long wooden bar with brass beer taps and a brass
+  foot rail, old mirrors behind the bar, bottles catching the light.
+- In the floorboards, a large square opening with an old railing around it.
+  Through it you see the flooded ground floor below: black still water,
+  old tables and chairs half under water, a few floating bottles.
+- A tall window on the left wall serves as the entrance. Outside it, rain
+  and a small wooden boat tied to the frame.
+- Worn leather corner booths. Low tables with half-finished pints.
+- Above the bar, a flickering holographic football match in soft cyan
+  (players are blurred shapes, no text).
+- Framed old photographs on the walls (blurred, no faces readable).
+- Distant blurred drinkers' silhouettes at the bar, out of focus.
+
+LIGHT AND MOOD
+Evening. Warm, deep amber from old pub lamps, brass glowing, a little cyan
+from the hologram and reflected in the water below. Cosy but worn, a last
+refuge.
+
+COLOUR
+Blue-black base, dominant warm amber and brown wood, cyan accents.
+
+COMPOSITION
+Keep the bar and the opening to the water in the middle band. The
+bottom-left corner stays dark (shadow of the floor). No one in focus.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers, logos or brand names. No daylight.
+No cartoon style. No frame or border.
+```
+
+#### `bg_river_steps.png`: the River Steps
+
+```
+Wide 16:9 environment illustration for a noir role-playing game set in
+London in 2081. Painterly digital illustration, moody graphic-novel concept
+art, visible brush strokes, not a photo, not 3D, not anime.
+
+SUBJECT
+Wide old stone steps on the south bank of the River Thames, leading straight
+down into the black water. Seen from the top of the steps, looking down and
+out across the river.
+
+DETAILS
+- Worn, wet, mossy stone steps with iron mooring rings. The lowest steps
+  disappear under the water.
+- Two or three small wooden boats tied up at the bottom, rocking. One
+  lantern on a post at the water's edge.
+- On the left edge, the end of a Victorian brick railway arch with faint
+  amber light from inside.
+- Across the wide black river, the drowned city: Georgian and Victorian
+  buildings flooded up to their lower floors, lit windows only higher up.
+- Rising above everything on the right, the Meridian Needle: a colossal
+  dark glass corporate tower disappearing into the clouds, thin cyan light
+  lines on its edges, the dome of St Paul's Cathedral enclosed inside its
+  base like a museum object.
+- A giant, softly blurred hologram of a calm woman's face looking down over
+  the city, in cyan.
+- Lantern-lit water taxis on the river. Mist low on the water. Rain rings on
+  the surface.
+
+LIGHT AND MOOD
+Deep night. Cold cyan from the tower and hologram, long reflections on the
+water, a little warm amber from the lantern and the arch. Still, wide,
+lonely. A place to think, or to disappear.
+
+COLOUR
+Blue-black and slate base, dominant cold cyan, small amber accents, tiny red
+aircraft warning lights on the tower.
+
+COMPOSITION
+Keep the river, the tower and the boats in the middle band. The bottom-left
+corner stays dark (the shadow of the steps). No people.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No people. No daylight.
+No cartoon style. No frame or border.
+```
+
+### 4.2 Portraits
+
+**Rules for all portraits**
+
+- Format **square 1:1**, at least 1024 × 1024.
+- **The same framing every time:** head and shoulders, face in the upper
+  middle, eyes about one third from the top, looking slightly to the side
+  of the camera.
+- **Dark, almost black background** with only a hint of the place behind.
+- **One warm key light** from one side and **one cold cyan rim light** from
+  the other, unless the prompt says otherwise. That is what makes them look
+  like one set.
+- Make 4–8 versions of each and keep the one that looks most like the
+  same painter made all of them.
+
+#### `por_okafor_lyle.png`: Chief Inspector Adaeze Okafor-Lyle
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking slightly
+past the viewer. Dark, almost black background with a faint hint of a glass
+office wall and blurred cyan screens behind her.
+
+CHARACTER
+A Black British woman in her late fifties, the chief inspector of a run-down
+London police station, thirty-one years in the job, close to retirement.
+Short natural grey hair, cut close. Reading glasses on a thin chain around
+her neck. Tired, intelligent, steady eyes that have seen everything. A firm
+mouth that rarely smiles but is not unkind. Fine lines on her forehead.
+She wears a dark navy police officer's coat with a high collar, thin cyan
+corporate piping on the shoulders, and a small silver rank badge.
+
+LIGHT
+Warm amber light from a desk lamp on her left side. Cold cyan rim light from
+screens on her right. Deep shadows.
+
+MOOD
+Authority, exhaustion, integrity. A good person running a compromised system.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+```
+
+#### `por_varley.png`: Sergeant Tom Varley
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking slightly
+past the viewer. Dark, almost black background with a hint of a pub's dark
+wood and amber lights behind him.
+
+CHARACTER
+A white British man in his mid-forties, a police sergeant with twenty-two
+years on the job. Broad, solid build. Short brown hair, damp from the rain,
+going grey at the temples. Two days of stubble. A pale scar cutting through
+his left eyebrow. A crooked, warm, friendly half-smile, but tired, worried
+eyes, as if he owes someone money. He wears a long dark police raincoat with
+thin reflective strips, collar up, rain drops on the shoulders, and a
+loosened dark tie.
+
+LIGHT
+Warm amber pub light from his left. Faint cold cyan rim light from his
+right. Rain drops catching the light.
+
+MOOD
+Funny, kind, reliable on the surface, with a secret underneath.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+```
+
+#### `por_wren.png`: Wren, the night-clinic nurse
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking calmly
+almost straight at the viewer. Dark, almost black background with a faint
+hint of a curved brick ceiling and a pale green curtain.
+
+CHARACTER
+A woman of South Asian descent who looks about thirty, small and slight.
+She is an artificial human, a replicant nurse, but looks fully human. Dark
+hair tied back in a practical low knot, a few loose strands. A calm,
+composed, gentle face, steady dark eyes, no make-up. Under her left eye, a
+small neat line of tiny red tattooed marks like a serial code (not
+legible), which she does not try to hide. She wears pale blue medical
+scrubs under a worn, oversized grey knitted cardigan with the sleeves pushed
+up, and a stethoscope around her neck.
+
+LIGHT
+Soft warm amber lamp light from her left. Cold cyan monitor light from her
+right, catching the red marks under her eye.
+
+MOOD
+Quiet strength, compassion, guardedness. Someone who has stitched up half
+the neighbourhood and trusts almost no one.
+
+MUST NOT CONTAIN
+No readable text, letters or logos. No cartoon or anime style. No frame.
+```
+
+#### `por_pryce.png`: Halloran Pryce, Meridian liaison
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking directly
+at the viewer. Dark, almost black background with a faint, clean cyan
+gradient, unlike everyone else's warm surroundings.
+
+CHARACTER
+A white British man in his mid-thirties, a corporate liaison officer.
+Perfectly combed sandy-blond hair, clean-shaven, smooth skin, no marks at
+all. A polite, thin, practised smile that does not reach his pale grey eyes.
+He is the only person in the city who is completely dry. Expensive
+charcoal suit, crisp white shirt, slim dark tie, and a small glowing cyan
+pin on his lapel, a simple geometric meridian-line symbol.
+
+LIGHT
+Clean, cold, even cyan-white light, almost clinical, with only a tiny touch
+of warm amber on one cheek.
+
+MOOD
+Friendly on the surface, unsettling underneath. A man who keeps very good
+records about you.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+```
+
+#### `por_bisi.png`: Auntie Bisi
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking slightly
+past the viewer as if about to tell you off. Dark background with steam and
+blurred paper lanterns behind her.
+
+CHARACTER
+A Nigerian-British woman in her mid-sixties who runs a noodle stall under
+the railway arches. Round, strong face, high cheekbones, laughter lines and
+sharp, shrewd, warm eyes. A colourful patterned head wrap in deep orange and
+indigo. Reading glasses pushed up onto the wrap. Small gold earrings. A
+padded, quilted dark coat with a stained cooking apron over it, and a
+wooden ladle resting on her shoulder.
+
+LIGHT
+Warm amber and orange lantern light from her left, steam glowing around
+her. A faint cold cyan rim light from the right.
+
+MOOD
+Sees everything, says a lot, feeds everyone. Warmth with a hard edge.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+```
+
+#### `por_moll.png`: Moll, the runaway Steward
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking straight
+at the viewer, pleading. Dark background with a hint of black river water
+and a lantern behind her.
+
+CHARACTER
+A young woman who looks about twenty-two. She is an artificial human, a
+domestic servant replicant who ran away, but looks fully human. Light
+brown hair, wet from the rain, sticking to her forehead. A gentle, pretty,
+frightened face, wide eyes, lips pressed together. A dark scarf she has just
+pulled down from her face. Under her left eye, a raw, shiny burn where she
+tried to burn off a serial number, partly covered by a small white clinic
+dressing taped at the edge. Under a stolen, too-large man's overcoat, the
+neat white collar of a household servant's uniform.
+
+LIGHT
+Cold cyan light from the river on her right, a little warm amber from a
+lantern on her left. Rain drops on her face and hair.
+
+MOOD
+Fear, dignity, exhaustion, hope. Not a victim and not a threat: a person.
+
+MUST NOT CONTAIN
+No gore. No readable text, letters, numbers or logos. No cartoon or anime
+style. No frame.
+```
+
+#### `por_cutter.png`: Cutter, the Tide boatman
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking sideways
+at something off-camera. Dark background with mist and black water.
+
+CHARACTER
+A thin, weathered man in his fifties, a smuggler who runs boats on the
+flooded Thames. Gaunt face, hollow cheeks, deep lines, grey stubble, a
+thin mouth. Watchful, narrow eyes that miss nothing. A dark, heavy oilskin
+coat with the hood up, rain running off the edge. A faded knitted scarf. A
+small brass earring.
+
+LIGHT
+Lit from below by a warm amber lantern, harsh shadows on his face. A thin
+cold cyan rim light from behind. Mist in the air.
+
+MOOD
+Quiet, practical, dangerous if needed. Does business, not favours.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon style. No frame.
+```
+
+#### `por_dougie.png`: Dougie, landlord of the Drowned Duck
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking slightly
+past the viewer. Dark background with a hint of brass beer taps, bottles and
+a dark wood bar.
+
+CHARACTER
+A white British pub landlord in his early seventies. Bald on top with a
+fringe of white hair, a big grey walrus moustache, red-veined cheeks,
+twinkling but tired blue eyes. A white shirt with sleeves rolled up, a
+dark waistcoat, braces, and a bar towel over one shoulder. Big, worn hands.
+
+LIGHT
+Deep warm amber pub light from his left, brass reflections. A faint cyan
+glow from a hologram on his right.
+
+MOOD
+Stubborn, funny, proud of his pub, has seen the city drown and refuses to
+leave.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers, logos or brand names. No cartoon style.
+No frame.
+```
+
+#### `por_crane.png`: Inspector Silas Crane, the Tallymen
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking straight
+through the viewer. Pure dark background, almost no detail.
+
+CHARACTER
+A tall, gaunt white man in his mid-forties, an elite hunter of runaway
+replicants with a perfect record. Close-cropped steel-grey hair, sharp
+cheekbones, a long straight nose, thin lips. Very pale grey eyes with no
+expression at all. An immaculate long grey coat with a high collar,
+buttoned to the throat, rain beading on the shoulders. Black leather gloves.
+
+LIGHT
+Cold, hard cyan rim light from behind and the side. Almost no warm light at
+all, only the faintest amber touch on one eye.
+
+MOOD
+Patient, polite, absolutely without mercy. The most frightening person in
+the room, and he knows it.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No weapons in frame. No cartoon
+style. No frame.
+```
+
+#### `por_player_01.png` … `por_player_08.png`: player portraits
+
+The eight portraits the player chooses from in character creation. Use the
+template and replace `[SUBJECT]` with one line from the list. All eight must
+look like a matching set: same framing, same coat, same light.
+
+```
+Square 1:1 character portrait for a noir role-playing game set in London
+in 2081. Painterly digital illustration, moody graphic-novel concept art,
+visible brush strokes, not a photo, not 3D, not anime.
+
+FRAMING
+Head and shoulders, centred, eyes one third from the top, looking slightly
+past the viewer. Dark, almost black background with a faint blur of rain and
+distant amber and cyan city lights.
+
+CHARACTER
+[SUBJECT]
+They are a new police constable in a run-down, corporate-owned police force.
+They wear a long dark police raincoat with thin reflective strips on the
+shoulders, the collar turned up, rain drops on the fabric and in the hair.
+Calm, neutral, slightly guarded expression, as if they are not sure the
+memories in their head are their own.
+
+LIGHT
+Warm amber light from the left, cold cyan rim light from the right, rain
+drops catching both.
+
+MOOD
+Tired, determined, alone in a big city.
+
+MUST NOT CONTAIN
+No readable text, letters, numbers or logos. No cartoon or anime style.
+No frame.
+```
+
+| File | `[SUBJECT]` |
 |---|---|
-| `bg_lambeth_station.png` | Interior of an old Victorian London police station turned into a cramped corporate precinct, wet coats on hooks, flickering cyan terminals, amber desk lamps, rain on tall arched windows, a faded blue police lamp outside. |
-| `bg_capsule_bunk.png` | Inside a tiny stacked capsule apartment in a London tower block, a narrow bed, a small window with rain and neon outside, a kettle, a few personal belongings, a filter mask hanging on a hook. |
-| `bg_arches_market.png` | A crowded night market under Victorian railway arches in Southwark, steaming food stalls, hanging lanterns, puddles, people in raincoats and masks, cables everywhere. |
-| `bg_night_clinic.png` | An improvised medical clinic in a brick railway arch, curtains between beds, old and new medical equipment, a single warm lamp, quiet and tired. |
-| `bg_drowned_duck_pub.png` | Interior of an old London pub, half the ground floor flooded, people drinking on the raised part, dark wood, brass, amber light, a holographic football match flickering. |
-| `bg_river_steps.png` | Stone steps leading down into the flooded Thames at night, boats tied up, a view of the drowned city and the giant dark corporate tower across the water. |
-| `map_london.png` | Top-down stylised map of London as a dark, painted city map, the Thames as a black glossy river, districts as glowing shapes, a giant tower in the City, flooded areas in the east shown as water with tower tops. Minimal, no text. |
+| `por_player_01.png` | A white woman in her mid-twenties with short dark hair, freckles and grey-green eyes. |
+| `por_player_02.png` | A Black man in his early thirties with close-cropped hair and a short neat beard. |
+| `por_player_03.png` | An East Asian woman in her thirties with a straight black bob and a small scar on her chin. |
+| `por_player_04.png` | A South Asian man in his late twenties with neat dark hair and a thin moustache. |
+| `por_player_05.png` | A white man in his fifties with grey stubble, a weathered face and a broken nose. |
+| `por_player_06.png` | A Black woman in her forties with long braids tied back and a calm, direct look. |
+| `por_player_07.png` | An androgynous person in their twenties of mixed heritage, with shaved sides and a short dark crest of hair. |
+| `por_player_08.png` | A woman of Middle Eastern heritage in her forties with dark hair in a low bun and fine lines around her eyes. |
 
-### 4.2 Portraits (square 1:1 or 3:4, head and shoulders, dark background)
+### 4.3 Later
 
-| File | Prompt (add the style text) |
+| File | Prompt idea |
 |---|---|
-| `por_okafor_lyle.png` | Portrait of a Black British woman in her late fifties, a police chief inspector, short grey hair, tired intelligent eyes, dark uniform coat, warm amber side light. |
-| `por_varley.png` | Portrait of a white British man in his forties, police sergeant, stubble, crooked friendly smile, scar on eyebrow, rain-damp hair, raincoat with reflective strips. |
-| `por_wren.png` | Portrait of a young woman of South Asian descent, a replicant nurse, calm gentle face, a small red serial number tattoo under her left eye, scrubs under a worn cardigan, cyan clinic light. |
-| `por_pryce.png` | Portrait of a polished corporate man in his thirties, perfect hair, thin smile, expensive dark suit with a subtle cyan pin, cold light. |
-| `por_bisi.png` | Portrait of a Nigerian-British woman in her sixties, a street-food cook, headwrap, reading glasses pushed up, shrewd warm eyes, apron over a quilted coat, steam and amber lantern light. |
-| `por_moll.png` | Portrait of a young woman in her twenties with a gentle, frightened face, a scarf pulled down from her face, a raw shiny burn under her left eye covered by a small clinic dressing, wet hair, river-night cyan light. |
-| `por_cutter.png` | Portrait of a thin weathered man in his fifties, a smuggler boatman, dark oilskin hood, stubble, watchful eyes, a lantern glow from below, mist. |
-| `por_dougie.png` | Portrait of an old white British pub landlord in his seventies, big moustache, rolled sleeves, a bar towel over one shoulder, warm amber pub light, dark wood. |
-| `por_crane.png` | Portrait of a tall gaunt man in his forties, an elite replicant hunter, close-cropped grey hair, pale eyes, immaculate long grey coat, no expression, cold cyan rim light. |
-| `por_player_01` … `por_player_08` | Eight player portraits: police officers of different ages, genders and ethnicities, wearing a police raincoat, neutral expression, same lighting and framing on each. |
+| `map_london.png` | Top-down stylised map of London as a dark, painted city map, the Thames as a black glossy river, districts as glowing shapes, a giant tower in the City, flooded areas in the east shown as water with tower tops. Minimal, no text. (For v0.2, when more districts arrive.) |
 
 ### Where to put the images
 
@@ -236,8 +853,11 @@ then it shows drawn placeholders.
 ### Tips
 
 - Keep **the same framing** for all portraits (same crop, same lighting).
-- Make a few extra versions of each portrait with different expressions
-  (neutral, angry, sad, scared) if possible. Name them e.g.
-  `por_wren_sad.png`.
-- Save images as PNG or WebP, max ~1920 px wide for backgrounds and ~768 px
-  for portraits, to keep the game fast.
+- If a portrait comes out with the wrong mood, ask for a change in plain
+  words, e.g. *"Same person, same light, but more tired and less smiling."*
+- Save images as **PNG** with exactly the names above. Shrink them to about
+  1920 px wide for backgrounds and about 768 px for portraits, to keep the
+  game fast. (Phones' built-in photo editors can resize.)
+- Extra expressions (angry, sad, scared) are planned for a later version.
+  Save good extra versions if you get them, e.g. `por_wren_sad.png`, but the
+  game does not use them yet.
