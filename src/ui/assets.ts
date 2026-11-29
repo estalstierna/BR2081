@@ -27,5 +27,5 @@ export const PORTRAIT_FILES: Record<string, string> = {
 export const bgUrl = (loc: string) => (BACKGROUND_FILES[loc] ? base + BACKGROUND_FILES[loc] : null);
 export const portraitUrl = (id: string) => (PORTRAIT_FILES[id] ? base + PORTRAIT_FILES[id] : null);
 export const playerPortraitUrl = (n: number) => base + `por_player_${String(n + 1).padStart(2, "0")}.png`;
-export const masterUrl = base + "master.png";
+export const masterUrl = base + "master.jpg";
 export const mapUrl = base + "map_bankside.png";

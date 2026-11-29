@@ -5,7 +5,7 @@ them automatically; until then it shows drawn placeholders.
 
 | File | What |
 |---|---|
-| `master.png` | The master image, shown on the title screen |
+| `master.jpg` | The master image, shown on the title screen |
 | `bg_capsule_bunk.png` | Your capsule |
 | `bg_lambeth_station.png` | Lambeth Station |
 | `bg_arches_market.png` | The Arches Market |
