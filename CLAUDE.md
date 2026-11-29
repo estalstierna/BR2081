@@ -1,6 +1,8 @@
 # Grey Meridian: notes for Claude
 
 - The owner does not code. Explain in Swedish, keep game text in English.
+- All new image prompts must follow the style guide and prompt structure in
+  `docs/art/ART_DIRECTION.md` (read it before writing one).
 - Image prompts for this game (in `docs/art/ART_DIRECTION.md` or in chat) must
   always end with the line:
   `Match the style, framing and lighting of the reference image.`
