@@ -5,6 +5,7 @@ import type { Game } from "../engine/controller";
 import { checkChance } from "../engine/game";
 import type { Line } from "../engine/story";
 import { Portrait } from "./Art";
+import { bgUrl } from "./assets";
 
 function Monitor({ m }: { m: NonNullable<Line["monitor"]> }) {
   const bar = (label: string, v: number, max: number, unit = "") => (
@@ -60,6 +61,7 @@ export function DialogueView({ game }: { game: Game }) {
 
   return (
     <div className="dialogue-backdrop" role="dialog" aria-modal="true">
+      {bgUrl(s.location) && <div className="dialogue-bg" style={{ backgroundImage: `url(${bgUrl(s.location)})` }} aria-hidden="true" />}
       <div className="dialogue">
         <aside className="dialogue-side">
           {lastSpeaker ? (
@@ -87,13 +89,15 @@ export function DialogueView({ game }: { game: Game }) {
               const chance = c.check ? Math.round(checkChance(s, c.check.skill, c.check.difficulty) * 100) : null;
               return (
                 <button key={c.index} className="choice" onClick={() => game.choose(c.index)}>
-                  <span className="num">{n + 1}.</span>
-                  {c.check && (
-                    <span className="check-tag">
-                      {SKILLS[c.check.skill].name.toUpperCase()} {c.check.difficulty} · {chance}%
-                    </span>
-                  )}
-                  <span>{c.text}</span>
+                  <span className="num">{n + 1}</span>
+                  <span className="choice-text">
+                    {c.check && (
+                      <span className="check-tag">
+                        {SKILLS[c.check.skill].name.toUpperCase()} {c.check.difficulty} · {chance}%
+                      </span>
+                    )}
+                    {c.text}
+                  </span>
                 </button>
               );
             })}

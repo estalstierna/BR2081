@@ -139,7 +139,7 @@ function LogPanel({ s }: { s: GameState }) {
   );
 }
 
-function DistrictMap({ game }: { game: Game }) {
+function DistrictMap({ game, onTravel }: { game: Game; onTravel?: () => void }) {
   const s = game.state;
   return (
     <div className="map" aria-label="Map of Bankside">
@@ -160,7 +160,10 @@ function DistrictMap({ game }: { game: Game }) {
           key={l.id}
           className={"map-node" + (l.id === s.location ? " here" : "")}
           style={{ left: `${l.map.x}%`, top: `${(l.map.y / 90) * 100}%` }}
-          onClick={() => game.travel(l.id)}
+          onClick={() => {
+            game.travel(l.id);
+            onTravel?.();
+          }}
         >
           <i />
           <span>{l.short}</span>
@@ -171,9 +174,25 @@ function DistrictMap({ game }: { game: Game }) {
 }
 
 type Tab = "status" | "case" | "standing" | "log";
+/** On phones the screen is split into these views, chosen in the bottom bar. */
+type MobileView = "here" | "map" | "status" | "case" | "log";
+
+const MOBILE_NAV: { id: MobileView; label: string; icon: string }[] = [
+  { id: "here", label: "Here", icon: "◉" },
+  { id: "map", label: "Map", icon: "⌖" },
+  { id: "status", label: "You", icon: "☰" },
+  { id: "case", label: "Case", icon: "✦" },
+  { id: "log", label: "Log", icon: "≡" },
+];
 
 export function GameView({ game, onMenu }: { game: Game; onMenu: () => void }) {
   const [tab, setTab] = useState<Tab>("status");
+  const [mview, setMview] = useState<MobileView>("here");
+  const showMobile = (v: MobileView) => {
+    setMview(v);
+    if (v === "status" || v === "case" || v === "log") setTab(v);
+    window.scrollTo({ top: 0 });
+  };
   const [saved, setSaved] = useState("");
   const s = game.state;
   const loc = game.location;
@@ -187,16 +206,18 @@ export function GameView({ game, onMenu }: { game: Game; onMenu: () => void }) {
   };
 
   return (
-    <div className={"game phase-" + s.phase}>
+    <div className={`game phase-${s.phase} m-${mview}`}>
       <header className="topbar">
         <div className="brand">GREY MERIDIAN</div>
         <div className="clock">
-          <b>{weekday(s.day)}</b> · Day {s.day} · <span className="amber">{PHASES[s.phase]}</span>
-          <span className="muted"> · Rain</span>
+          <b>{weekday(s.day)}</b>
+          <span className="muted"> · Day {s.day} · </span>
+          <span className="amber">{PHASES[s.phase]}</span>
+          <span className="muted hide-m"> · Rain</span>
         </div>
         <div className="money">
           ₥<b>{s.player.money}</b>
-          <span className="muted small"> debt ₥{s.player.debt}</span>
+          <span className="muted small hide-m"> debt ₥{s.player.debt}</span>
         </div>
         <div className="menu-buttons">
           <button className="link" onClick={save}>
@@ -210,7 +231,7 @@ export function GameView({ game, onMenu }: { game: Game; onMenu: () => void }) {
       </header>
 
       <main className="layout">
-        <section className="scene">
+        <section className="scene m-view-here">
           <div className="scene-frame">
             <SceneArt loc={loc.id} hue={loc.hue} title={loc.name} />
             <div className="scene-title">
@@ -239,8 +260,7 @@ export function GameView({ game, onMenu }: { game: Game; onMenu: () => void }) {
               <button key={a.id} className="action" onClick={() => game.doAction(a.id)}>
                 <span>{a.label}</span>
                 <span className="meta">
-                  {a.cost ? `₥${price(s, a.cost)}` : ""}
-                  {a.time ? ` · ${a.time} phase` : ""}
+                  {[a.cost ? `₥${price(s, a.cost)}` : "", a.time ? `${a.time} phase` : ""].filter(Boolean).join(" · ")}
                   {a.hint ? <em> {a.hint}</em> : null}
                 </span>
               </button>
@@ -250,22 +270,41 @@ export function GameView({ game, onMenu }: { game: Game; onMenu: () => void }) {
         </section>
 
         <aside className="side">
-          <DistrictMap game={game} />
-          <nav className="tabs">
+          <div className="m-view-map">
+            <DistrictMap game={game} onTravel={() => showMobile("here")} />
+            <p className="small muted m-only map-hint">Tap a place to go there. Travel inside Bankside takes no time.</p>
+          </div>
+          <nav className="tabs hide-m">
             {(["status", "case", "standing", "log"] as Tab[]).map((t) => (
               <button key={t} className={tab === t ? "on" : ""} onClick={() => setTab(t)}>
                 {t === "status" ? "You" : t === "case" ? "Case" : t === "standing" ? "Standing" : "Log"}
               </button>
             ))}
           </nav>
-          <div className="tab-body">
-            {tab === "status" && <StatusPanel s={s} />}
+          <div className="tab-body m-view-info">
+            {tab === "status" && (
+              <>
+                <StatusPanel s={s} />
+                <div className="m-only">
+                  <StandingPanel s={s} />
+                </div>
+              </>
+            )}
             {tab === "case" && <CasePanel s={s} />}
             {tab === "standing" && <StandingPanel s={s} />}
             {tab === "log" && <LogPanel s={s} />}
           </div>
         </aside>
       </main>
+
+      <nav className="bottom-nav" aria-label="Views">
+        {MOBILE_NAV.map((n) => (
+          <button key={n.id} className={mview === n.id ? "on" : ""} onClick={() => showMobile(n.id)}>
+            <i aria-hidden="true">{n.icon}</i>
+            <span>{n.label}</span>
+          </button>
+        ))}
+      </nav>
 
       {game.dialogue && <DialogueView game={game} />}
     </div>
