@@ -58,7 +58,7 @@ export function Create({ onStart, onBack }: { onStart: (o: NewGameOptions) => vo
         <div className="portrait-pick">
           {Array.from({ length: 8 }, (_, i) => (
             <button key={i} className={"pick" + (portrait === i ? " on" : "")} onClick={() => setPortrait(i)} aria-label={`Portrait ${i + 1}`}>
-              <Portrait id="you" playerPortrait={i} size={56} />
+              <Portrait id="you" playerPortrait={i} size={88} />
             </button>
           ))}
         </div>
