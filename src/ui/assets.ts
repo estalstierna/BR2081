@@ -13,19 +13,19 @@ export const BACKGROUND_FILES: Record<string, string> = {
 };
 
 export const PORTRAIT_FILES: Record<string, string> = {
-  okafor: "por_okafor_lyle.png",
-  varley: "por_varley.png",
-  wren: "por_wren.png",
-  pryce: "por_pryce.png",
-  bisi: "por_bisi.png",
-  moll: "por_moll.png",
-  cutter: "por_cutter.png",
-  dougie: "por_dougie.png",
-  crane: "por_crane.png",
+  okafor: "por_okafor_lyle.jpg",
+  varley: "por_varley.jpg",
+  wren: "por_wren.jpg",
+  pryce: "por_pryce.jpg",
+  bisi: "por_bisi.jpg",
+  moll: "por_moll.jpg",
+  cutter: "por_cutter.jpg",
+  dougie: "por_dougie.jpg",
+  crane: "por_crane.jpg",
 };
 
 export const bgUrl = (loc: string) => (BACKGROUND_FILES[loc] ? base + BACKGROUND_FILES[loc] : null);
 export const portraitUrl = (id: string) => (PORTRAIT_FILES[id] ? base + PORTRAIT_FILES[id] : null);
-export const playerPortraitUrl = (n: number) => base + `por_player_${String(n + 1).padStart(2, "0")}.png`;
+export const playerPortraitUrl = (n: number) => base + `por_player_${String(n + 1).padStart(2, "0")}.jpg`;
 export const masterUrl = base + "master.jpg";
 export const mapUrl = base + "map_bankside.png";

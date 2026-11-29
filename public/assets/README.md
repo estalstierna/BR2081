@@ -12,7 +12,7 @@ them automatically; until then it shows drawn placeholders.
 | `bg_night_clinic.jpg` | The Night Clinic |
 | `bg_drowned_duck_pub.jpg` | The Drowned Duck |
 | `bg_river_steps.jpg` | The River Steps |
-| `por_okafor_lyle.png`, `por_varley.png`, `por_wren.png`, `por_pryce.png`, `por_bisi.png`, `por_moll.png`, `por_cutter.png`, `por_dougie.png`, `por_crane.png` | Character portraits (square) |
-| `por_player_01.png` … `por_player_08.png` | The eight player portraits (square) |
+| `por_okafor_lyle.jpg`, `por_varley.jpg`, `por_wren.jpg`, `por_pryce.jpg`, `por_bisi.jpg`, `por_moll.jpg`, `por_cutter.jpg`, `por_dougie.jpg`, `por_crane.jpg` | Character portraits (square, 512 px) |
+| `por_player_01.jpg` … `por_player_08.jpg` | The eight player portraits (square, 512 px) |
 
 Prompts for every image are in `docs/art/ART_DIRECTION.md`.

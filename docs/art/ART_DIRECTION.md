@@ -501,6 +501,13 @@ No cartoon style. No frame or border.
   like one set.
 - Make 4–8 versions of each and keep the one that looks most like the
   same painter made all of them.
+- **Style reference:** use the finished Okafor-Lyle portrait
+  (`public/assets/por_okafor_lyle.jpg`) as the reference image for every
+  other portrait, not the master image. Add the line *"Match the style,
+  framing and lighting of the reference image."* to the prompt.
+- Paste **only** the character's prompt. The negative prompt is only for
+  tools with a separate negative field (Stable Diffusion, Leonardo); in
+  ChatGPT or Gemini the *MUST NOT CONTAIN* part is enough.
 
 #### `por_okafor_lyle.png`: Chief Inspector Adaeze Okafor-Lyle
 
