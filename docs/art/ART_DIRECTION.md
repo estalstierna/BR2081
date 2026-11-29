@@ -889,7 +889,72 @@ Match the style, framing and lighting of the reference image.
 | `por_player_07.png` | An androgynous person in their twenties of mixed heritage, with shaved sides and a short dark crest of hair. |
 | `por_player_08.png` | A woman of Middle Eastern heritage in her forties with dark hair in a low bun and fine lines around her eyes. |
 
-### 4.3 Later
+### 4.3 The district map
+
+#### `map_bankside.png`: map of Bankside
+
+The map in the side panel (desktop) and the *Map* tab (phone). The game draws
+the place names and the glowing dots on top, so the image must have **no
+text**. The places should be roughly where the prompt says; Claude moves the
+dots to match the finished image.
+
+```
+Square 1:1 illustrated district map for a noir role-playing game set in
+London in 2081. Painterly digital illustration, moody graphic-novel concept
+art, visible brush strokes, not a photo, not 3D, not anime, not a clean
+vector map.
+
+SUBJECT
+A top-down, slightly tilted bird's-eye view of one small South London
+district called Bankside (around Waterloo and Lambeth), at night in the rain,
+painted like an old detective's map that has come to life. The River Thames
+runs along the top edge.
+
+LAYOUT (positions as percent from the left and from the top)
+- Top edge, about the top fifth of the image: the wide black River Thames,
+  glossy with rain, a few lantern-lit boats, long cyan reflections. Across
+  the river at the top right, only the base of a colossal dark glass tower
+  with thin cyan lines, cut off by the top edge.
+- About 30% left, 22% down, at the riverbank: wide stone steps going down
+  into the water, a single warm lantern, small boats tied up.
+- About 50% left, 33% down: an old pub with a flooded ground floor, warm
+  amber windows, a boat moored at a first-floor window.
+- About 76% left, 44% down: one brick railway arch with a half-raised
+  shutter and a soft warm lamp glow inside (a small clinic).
+- About 38% left, 58% down: a Victorian police station, a solid brick and
+  stone building with tall arched windows and a blue police lamp outside.
+- About 60% left, 69% down: a long row of Victorian railway arches with a
+  busy market under them, lanterns, steam and stalls, an elevated railway
+  line on top running diagonally.
+- About 18% left, 80% down: tall stacked housing towers made of capsule
+  apartments, tiny lit windows, gantries and laundry lines.
+- In between: narrow wet cobbled streets, rooftops, chimneys, cables,
+  puddles, flooded patches reflecting light. Darker, quieter areas towards
+  the edges and corners.
+
+LIGHT AND MOOD
+Night. Each of the seven places glows softly (mostly warm amber, the river
+and tower cold cyan) so they stand out from the dark streets around them.
+Rain streaks over everything. Quiet, lonely, melancholic.
+
+COLOUR
+Blue-black and slate grey base, sodium amber and cold cyan accents, tiny red
+lights.
+
+COMPOSITION
+Keep the seven places clearly separated with dark space between them, so
+the game can put a small label under each. Keep the four corners dark.
+
+MUST NOT CONTAIN
+No text, labels, letters, numbers, street names, compass rose, legend or
+logos. No people in focus. No daylight. No cartoon style. No frame or border.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: `master.jpg`.
+
+### 4.4 Later
 
 | File | Prompt idea |
 |---|---|

@@ -12,6 +12,7 @@ them automatically; until then it shows drawn placeholders.
 | `bg_night_clinic.jpg` | The Night Clinic |
 | `bg_drowned_duck_pub.jpg` | The Drowned Duck |
 | `bg_river_steps.jpg` | The River Steps |
+| `map_bankside.jpg` | Map of Bankside (square, no text) |
 | `por_okafor_lyle.jpg`, `por_varley.jpg`, `por_wren.jpg`, `por_pryce.jpg`, `por_bisi.jpg`, `por_moll.jpg`, `por_cutter.jpg`, `por_dougie.jpg`, `por_crane.jpg` | Character portraits (square, 512 px) |
 | `por_player_01.jpg` … `por_player_08.jpg` | The eight player portraits (square, 512 px) |
 
