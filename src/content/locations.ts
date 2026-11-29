@@ -34,7 +34,7 @@ export interface Location {
   name: string;
   short: string;
   desc: string[]; // by phase, or one for all
-  /** Position on the district map, in percent. */
+  /** Position on the district map, in percent of its width and height. */
   map: { x: number; y: number };
   hue: number; // placeholder art colour
   actions: Action[];
@@ -65,7 +65,7 @@ export const LOCATIONS: Location[] = [
       "Neon from an advert across the gap paints the ceiling cyan, then pink, then cyan.",
       "The stack is never quiet. Footsteps on the gantry. A baby. The rain on the plastic roof.",
     ],
-    map: { x: 18, y: 72 },
+    map: { x: 14, y: 73 },
     hue: 220,
     actions: [
       {
@@ -107,7 +107,7 @@ export const LOCATIONS: Location[] = [
       "The evening crew trickles in. The lights are dimmed to save Meridian money.",
       "A skeleton night shift. The holding cells are full and quiet.",
     ],
-    map: { x: 38, y: 52 },
+    map: { x: 31, y: 46 },
     hue: 200,
     actions: [
       {
@@ -167,7 +167,7 @@ export const LOCATIONS: Location[] = [
       "Lanterns come on under the arches. The food stalls fill up with tired people.",
       "Most stalls are shuttered. A few lanterns still burn. Someone is sleeping under a tarp.",
     ],
-    map: { x: 60, y: 62 },
+    map: { x: 66, y: 70 },
     hue: 30,
     actions: [
       {
@@ -218,7 +218,7 @@ export const LOCATIONS: Location[] = [
       "Inside the arch: curtained beds, a warm lamp, old and new machines side by side. It smells of antiseptic and rain.",
       "The clinic is full. A man with a bandaged hand sleeps in a chair. The kettle is always on.",
     ],
-    map: { x: 76, y: 40 },
+    map: { x: 80, y: 44 },
     hue: 180,
     actions: [
       {
@@ -246,7 +246,7 @@ export const LOCATIONS: Location[] = [
       "The Duck is full: dockers, cops, a few masked faces in the corner. Everyone pretends not to listen to everyone.",
       "Last orders came and went. The die-hards stay. Dougie wipes the same glass for the tenth time.",
     ],
-    map: { x: 50, y: 30 },
+    map: { x: 47, y: 25 },
     hue: 35,
     actions: [
       {
@@ -276,7 +276,7 @@ export const LOCATIONS: Location[] = [
       "The holograms across the river come on: a calm giant face looking down on the city.",
       "Night on the river. Lanterns on the water. The Needle's cyan lines pulse slowly, like breathing.",
     ],
-    map: { x: 30, y: 20 },
+    map: { x: 18, y: 19 },
     hue: 210,
     actions: [
       {

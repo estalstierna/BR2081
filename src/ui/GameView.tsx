@@ -5,7 +5,8 @@ import { ATTRIBUTES, CHARACTERS, DIFFICULTY, FACTIONS, PHASES, RANK_MERIT, RANKS
 import { CASE_DEADLINE_DAY, price, repWord, skillLevel, weekday } from "../engine/game";
 import type { Game } from "../engine/controller";
 import type { Attribute, FactionId, GameState, Need, Skill } from "../engine/types";
-import { Portrait, SceneArt } from "./Art";
+import { Img, Portrait, SceneArt } from "./Art";
+import { mapUrl } from "./assets";
 import { DialogueView } from "./Dialogue";
 
 const NEED_LABEL: Record<Need, string> = { health: "Health", hunger: "Food", fatigue: "Rest", lungs: "Lungs" };
@@ -139,27 +140,31 @@ function LogPanel({ s }: { s: GameState }) {
   );
 }
 
+function MapFallback() {
+  // Drawn map, used until map_bankside.jpg exists.
+  return (
+    <svg viewBox="0 0 100 100" className="map-svg" aria-hidden="true">
+      <path d="M-5 9 C 20 15, 45 5, 60 15 S 90 11, 105 24 L 105 -5 L -5 -5 Z" fill="var(--water)" />
+      <path d="M-5 9 C 20 15, 45 5, 60 15 S 90 11, 105 24" fill="none" stroke="var(--cyan-dim)" strokeWidth="0.4" />
+      {LOCATIONS.map((a, i) =>
+        LOCATIONS.slice(i + 1).map((b) => (
+          <line key={a.id + b.id} x1={a.map.x} y1={a.map.y} x2={b.map.x} y2={b.map.y} stroke="var(--line)" strokeWidth="0.25" />
+        )),
+      )}
+    </svg>
+  );
+}
+
 function DistrictMap({ game, onTravel }: { game: Game; onTravel?: () => void }) {
   const s = game.state;
   return (
     <div className="map" aria-label="Map of Bankside">
-      <svg viewBox="0 0 100 90" className="map-svg" aria-hidden="true">
-        <path d="M-5 8 C 20 14, 45 4, 60 14 S 90 10, 105 22 L 105 -5 L -5 -5 Z" fill="var(--water)" />
-        <path d="M-5 8 C 20 14, 45 4, 60 14 S 90 10, 105 22" fill="none" stroke="var(--cyan-dim)" strokeWidth="0.4" />
-        {LOCATIONS.map((a, i) =>
-          LOCATIONS.slice(i + 1).map((b) => (
-            <line key={a.id + b.id} x1={a.map.x} y1={a.map.y} x2={b.map.x} y2={b.map.y} stroke="var(--line)" strokeWidth="0.25" />
-          )),
-        )}
-        <text x="80" y="6" fontSize="3.2" fill="var(--cyan-dim)" fontFamily="IBM Plex Mono, monospace">
-          THAMES
-        </text>
-      </svg>
+      <Img src={mapUrl} alt="" className="map-img" fallback={<MapFallback />} />
       {LOCATIONS.map((l) => (
         <button
           key={l.id}
           className={"map-node" + (l.id === s.location ? " here" : "")}
-          style={{ left: `${l.map.x}%`, top: `${(l.map.y / 90) * 100}%` }}
+          style={{ left: `${l.map.x}%`, top: `${l.map.y}%` }}
           onClick={() => {
             game.travel(l.id);
             onTravel?.();
