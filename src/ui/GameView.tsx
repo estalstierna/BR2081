@@ -8,6 +8,7 @@ import type { Attribute, FactionId, GameState, Need, Skill } from "../engine/typ
 import { Img, Portrait, SceneArt } from "./Art";
 import { mapUrl } from "./assets";
 import { DialogueView } from "./Dialogue";
+import { Dossier } from "./Dossier";
 
 const NEED_LABEL: Record<Need, string> = { health: "Health", hunger: "Food", fatigue: "Rest", lungs: "Lungs" };
 
@@ -194,6 +195,7 @@ const MOBILE_NAV: { id: MobileView; label: string; icon: string }[] = [
 export function GameView({ game, onMenu }: { game: Game; onMenu: () => void }) {
   const [tab, setTab] = useState<Tab>("status");
   const [mview, setMview] = useState<MobileView>("here");
+  const [dossier, setDossier] = useState(false);
   const showMobile = (v: MobileView) => {
     setMview(v);
     if (v === "status" || v === "case" || v === "log") setTab(v);
@@ -217,7 +219,8 @@ export function GameView({ game, onMenu }: { game: Game; onMenu: () => void }) {
         <div className="brand">GREY MERIDIAN</div>
         <div className="clock">
           <b>{weekday(s.day)}</b>
-          <span className="muted"> · Day {s.day} · </span>
+          <span className="muted hide-m"> · Day {s.day}</span>
+          <span className="muted"> · </span>
           <span className="amber">{PHASES[s.phase]}</span>
           <span className="muted hide-m"> · Rain</span>
         </div>
@@ -226,6 +229,9 @@ export function GameView({ game, onMenu }: { game: Game; onMenu: () => void }) {
           <span className="muted small hide-m"> debt ₥{s.player.debt}</span>
         </div>
         <div className="menu-buttons">
+          <button className="link" onClick={() => setDossier(true)}>
+            Dossier
+          </button>
           <button className="link" onClick={save}>
             Save
           </button>
@@ -313,6 +319,7 @@ export function GameView({ game, onMenu }: { game: Game; onMenu: () => void }) {
       </nav>
 
       {game.dialogue && <DialogueView game={game} />}
+      {dossier && !game.dialogue && <Dossier s={s} onClose={() => setDossier(false)} />}
     </div>
   );
 }

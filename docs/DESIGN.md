@@ -115,7 +115,7 @@ values** (see 5.6).
 
 | # | District | Real London | Mood | Who rules |
 |---|---|---|---|---|
-| 1 | **The Square Mile** | City of London | A sealed arcology of glass under a dome of filtered air. Clean, silent, threatening. The **Meridian Needle** stands where St Paul's once was (the dome is kept inside the tower as a "heritage feature"). | Meridian |
+| 1 | **The Square Mile** | City of London | A sealed arcology of glass under a dome of filtered air. Clean, silent, threatening. The **Meridian Needle**, a 1200 m tapering spire of dark glass, stands where St Paul's once was; the cathedral's dome is kept inside its glass base as a "heritage feature". | Meridian |
 | 2 | **Bankside** | Southwark, Lambeth, Waterloo | Markets, flats in stacks, noodle bars under railway arches. The Met's **Lambeth Station** is here. **Starting district.** | The Met (barely) |
 | 3 | **Westminster Shallows** | Westminster, Whitehall | Knee-deep water, gondola taxis, the Glass Assembly, the empty palace-hotel. Tourists and lobbyists. | The Assembly (for show) |
 | 4 | **The Drowned East** | Docklands, Canary Wharf, Isle of Dogs | Towers sticking out of the water, linked by rope bridges and boats. Stilt villages, smugglers, refugees. | The Tide (gang) |
@@ -541,6 +541,7 @@ features easy.
 | 2026-11-29 | Movement: click-to-visit locations (6.3). |
 | 2026-11-29 | Tone and content rules (6.4). |
 | 2026-11-29 | v0.2 split in three steps. Step 1 built: duty board with 8 patrol jobs (max 2 a day, 4-day cooldown), the Standoff (talk, threaten, cover, aim, shoot, rush, back off; 4 rounds), shift pay by rank (₥55 + ₥15 per rank), a flat on Roupell Street offered at the first promotion (₥220 a week, better sleep). |
+| 2026-12-01 | Concept sheets approved as canon: patrol and tactical police, London 2081, the Meridian Needle (now a tapering glass spire). Shown in the game's Dossier. |
 
 ## 10. Open questions
 

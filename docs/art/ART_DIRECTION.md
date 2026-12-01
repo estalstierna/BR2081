@@ -28,6 +28,30 @@ it, with the master image as a **style reference**.
 
 ---
 
+### The Meridian Needle (canonical shape)
+
+Decided 2026-12-01 from the concept sheets (`public/assets/sheets/`):
+the Needle is a **tapering glass pyramid-spire**. A wide, square glass base
+that flares out at ground level and encloses the whole dome of St Paul's
+Cathedral; four sides that narrow steadily into a slim, blunt top lost in
+the clouds; a fine grid of dark smoked glass panels; a thin cyan light line
+up each of the four corners; small red aircraft lights near the top. It is
+roughly 1200 m tall, about twelve times the height of Big Ben. Not a straight
+box, not a twin-pronged spire, no cables or spikes.
+
+Short version for prompts:
+
+```
+the Meridian Needle: a colossal tapering skyscraper of dark smoked glass,
+a wide square glass base flaring out at ground level and enclosing the
+whole lit dome of St Paul's Cathedral, four sides narrowing into a slim
+blunt top lost in the clouds, a thin cyan light line up each corner, small
+red aircraft lights near the top
+```
+
+The master image (title screen) shows an earlier, straighter version. That
+is fine at that distance; all new images use the shape above.
+
 ## 2. The master image
 
 Generate this first. Make 4–8 versions, choose the best one, and save it as
@@ -101,13 +125,13 @@ BACKGROUND: THE DROWNED CITY
   buildings and Victorian rooftops rising out of the water, with lit windows
   only on their upper floors. Makeshift walkways and rope bridges between
   buildings.
-- THE MERIDIAN NEEDLE: one colossal, monolithic corporate skyscraper of dark
-  smoked glass and black stone, far taller than anything else, rising
-  straight up into the clouds and vanishing into them. At its base, visible
-  through the glass like a museum object, the famous dome of St Paul's
-  Cathedral sits enclosed inside the tower. Thin, precise cyan light lines
-  run vertically up the edges of the tower. A small cluster of red aircraft
-  warning lights near where it enters the clouds.
+- THE MERIDIAN NEEDLE: one colossal tapering corporate skyscraper of dark
+  smoked glass, far taller than anything else. A wide square glass base
+  flares out at ground level, and inside it, visible through the glass like
+  a museum object, sits the whole lit dome of St Paul's Cathedral. The four
+  sides narrow steadily into a slim blunt top that vanishes into the clouds.
+  A thin, precise cyan light line runs up each corner. A small cluster of
+  red aircraft warning lights near the top.
 - Brutalist concrete megastructures and towers of stacked housing in the
   distance, dotted with tiny lit windows.
 - Two or three enormous, softly blurred holographic advertisements floating
@@ -473,9 +497,10 @@ DETAILS
 - Across the wide black river, the drowned city: Georgian and Victorian
   buildings flooded up to their lower floors, lit windows only higher up.
 - Rising above everything on the right, the Meridian Needle: a colossal
-  dark glass corporate tower disappearing into the clouds, thin cyan light
-  lines on its edges, the dome of St Paul's Cathedral enclosed inside its
-  base like a museum object.
+  tapering skyscraper of dark smoked glass, its wide square glass base
+  enclosing the whole lit dome of St Paul's Cathedral, its four sides
+  narrowing into a slim top lost in the clouds, a thin cyan light line up
+  each corner.
 - A giant, softly blurred hologram of a calm woman's face looking down over
   the city, in cyan.
 - Lantern-lit water taxis on the river. Mist low on the water. Rain rings on
@@ -1267,6 +1292,23 @@ then it shows drawn placeholders.
 
 ## 5. Concept sheets (reference art)
 
+### Approved sheets
+
+These are canon. Use them as reference images for anything they show. They
+are also shown in the game, in the **Dossier**.
+
+| File | Shows | Use as reference for |
+|---|---|---|
+| `public/assets/sheets/sheet_police_patrol.jpg` | Patrol uniform, kit, rank patches | Any ordinary police officer |
+| `public/assets/sheets/sheet_police_tactical.jpg` | Tactical unit, armour, HUD scan | Raids, riots, sweeps |
+| `public/assets/sheets/sheet_london.jpg` | City map, civic buildings, infrastructure, palette | Any new district or building |
+| `public/assets/sheets/sheet_needle.jpg` | The Meridian Needle from every side | Anything with the Needle in it |
+
+For a new image, upload the relevant sheet **and** the style reference
+(`master.jpg` for scenes, the Okafor-Lyle portrait for portraits).
+
+### Prompts
+
 Concept sheets lock down how things look, so every later image agrees. They
 are used as **reference images** for new art, and can be shown in the game
 later (a codex or gallery).
@@ -1455,11 +1497,11 @@ with a short label:
 A tiny north arrow. The flooded areas are clearly shown as water.
 
 PANEL 2, TALL, RIGHT: "THE MERIDIAN NEEDLE"
-A colossal, monolithic tower of dark smoked glass and black stone, far
-taller than anything else, rising into the clouds, thin cyan light lines
-running up its edges, red aircraft lights near the top. At its base, the
-dome of St Paul's Cathedral sits enclosed inside the glass like a museum
-object. A height scale on the left with labels "0 m", "400 m", "800 m",
+A colossal tapering skyscraper of dark smoked glass, far taller than
+anything else: a wide square glass base flaring out at ground level and
+enclosing the whole lit dome of St Paul's Cathedral, four sides narrowing
+into a slim blunt top in the clouds, a thin cyan light line up each corner,
+red aircraft lights near the top. A height scale on the left with labels "0 m", "400 m", "800 m",
 "1200 m".
 
 PANEL 3, ROW OF THREE: "CIVIC"
@@ -1519,12 +1561,13 @@ HEADER (exact text)
 
 THE BUILDING
 The headquarters of Meridian Holdings in the City of London. One colossal
-monolithic skyscraper of dark smoked glass and polished black stone, square
-in plan with chamfered corners, tapering very slightly, so tall it vanishes
-into the clouds. Thin, precise cyan light lines run vertically up all four
-corners. Small clusters of red aircraft lights. At the base, a vast glass
-atrium encloses the real dome of St Paul's Cathedral, kept inside like a
-museum object, warm light on the old stone. Floodwater laps at the outer
+tapering skyscraper of dark smoked glass, square in plan. A wide glass base
+flares out at ground level and encloses the whole real dome of St Paul's
+Cathedral, kept inside like a museum object, warm light on the old stone.
+The four sides narrow steadily into a slim blunt top lost in the clouds,
+about 1200 m up. A fine grid of glass panels. A thin, precise cyan light
+line runs up each of the four corners. Small clusters of red aircraft
+lights. Floodwater laps at the outer
 plaza. Not alien, not organic: clean, corporate, monumental.
 
 PANELS (each with a short label)
@@ -1540,7 +1583,7 @@ PANELS (each with a short label)
 6. "IN CONTEXT": the tower seen from the flooded South Bank across the
    Thames, Victorian railway arches in front.
 7. "SCALE": a small silhouette row: "LAMBETH STATION", "BIG BEN",
-   "THE NEEDLE".
+   "THE NEEDLE". The Needle is about twelve times taller than Big Ben.
 
 PALETTE STRIP (bottom, four swatches with labels)
 "SMOKED GLASS #1B2230", "BLACK STONE #0E1116", "MERIDIAN CYAN #5FD6E0",
@@ -1560,4 +1603,4 @@ sheet from another game is uploaded, copy only its layout, never its designs.
 Match the style, framing and lighting of the reference image.
 ```
 
-Reference image: `master.jpg` (the Needle is already in it).
+Reference image: `public/assets/sheets/sheet_needle.jpg` (the approved sheet).
