@@ -1368,25 +1368,39 @@ through a silver ring.
 MAIN AREA: TURNAROUND
 The same tactical officer shown three times, full body: front view, side
 view, back view. Used for riots, raids and Labour Card sweeps; paid for by
-Meridian and better equipped than the ordinary police. The kit:
-- A rounded matte navy-black helmet with a wide smoked visor that shows a
-  faint face behind it, a thin cyan light line around the rim, and a short
-  built-in filter on the jaw. Not a gas-mask face.
-- Layered dark navy ballistic armour plates over a shortened version of the
-  patrol greatcoat (thigh length), high collar, the same silver reflective
-  bands around the upper sleeves, now with a thin cyan line next to them.
+Meridian, heavier and far better equipped than the ordinary police. Big,
+bulky, armoured, faceless. The kit:
+- An angular, armoured full helmet in dark gunmetal: a narrow horizontal
+  smoked visor slit across the eyes, layered plates over the jaw and the
+  back of the head, two short swept-back fins on the sides holding thin
+  radio antennas. A dark knitted hood or balaclava under the helmet, pulled
+  up around the neck. A thin cyan light line along the visor edge.
+- Heavy segmented body armour in matte navy-black and gunmetal: layered
+  chest plates, large rounded shoulder plates, armoured forearms and thick
+  armoured gloves, worn over a dark tactical jacket with a high collar.
+- A white rectangular patch on the chest with black block letters: "MET".
+- One small red strobe light on the right shoulder plate and one blue strobe
+  light on the left.
+- Thin silver reflective bands around the upper arms with a cyan line next
+  to them, so it still belongs with the patrol uniform.
 - On the back plate, in silver-grey block letters: "MET TACTICAL".
-- Armoured gloves, knee and shin guards over heavy boots.
-- A transparent riot shield with the cyan-line-in-ring mark in its centre.
-- A short black carbine on a sling and an extending baton.
-- A waterproof rain cape rolled on the back of the shoulders.
+- Armoured thigh plates and knee guards, heavy boots.
+- A short black carbine on a sling across the chest, an extending baton,
+  a transparent riot shield in the side view with the cyan-line-in-ring
+  mark in its centre.
+- Rain beads and streaks of water on all the armour.
 
 RIGHT COLUMN: DETAIL PANELS (each with a short label)
-1. "VISOR": the helmet from the front, rain on the smoked visor.
-2. "RIM LIGHT": the cyan light line on the helmet, glowing.
-3. "BACK PLATE": the "MET TACTICAL" lettering, worn and scratched.
-4. "SHIELD": the riot shield, rain-streaked.
-5. "BOOT": the armoured boot and its tread.
+1. "VISOR": the helmet from the front, the narrow smoked visor slit, rain on
+   the plates, the antennas.
+2. "SHOULDER LIGHTS": the red and blue strobes on the shoulder plates,
+   glowing in the rain.
+3. "CHEST PATCH": the white "MET" patch, worn and wet.
+4. "BACK PLATE": the "MET TACTICAL" lettering, scratched.
+5. "HUD SCAN": what the officer sees through the visor: a floating cyan
+   holographic overlay of a suspect's skeleton and brain, with a pulse line
+   and a small red warning box (tiny unreadable text only). Used to spot
+   replicants and check Labour Cards.
 
 BOTTOM ROW: EQUIPMENT (each with a short label)
 "CARBINE", "BATON", "FLASH CHARGE" (a small grenade-like canister),
@@ -1394,16 +1408,17 @@ BOTTOM ROW: EQUIPMENT (each with a short label)
 Card scanner with a cyan screen).
 
 PALETTE STRIP (bottom right, five swatches with labels)
-"NAVY #1A2433", "ARMOUR #12161D", "SILVER #A9B2BC", "CYAN #5FD6E0",
+"NAVY #1A2433", "GUNMETAL #2A2F36", "SILVER #A9B2BC", "CYAN #5FD6E0",
 "WARNING RED #E05A5A".
 
 LIGHT AND MOOD
 Colder than the patrol sheet: mostly cyan rim light, only a little warm
-amber. Rain beads on the armour. Intimidating, anonymous, corporate.
+amber, red and blue strobe glints. Intimidating, anonymous, corporate, the
+fist of Meridian inside a police uniform.
 
 MUST NOT CONTAIN
-No crowns. No gas-mask faces, no armbands. No other text than the labels
-listed. No cartoon or anime style.
+No crowns. No gas-mask faces, no armbands, no animal ears. No other text
+than the labels listed. No cartoon or anime style.
 
 REFERENCE IMAGE
 Use the reference image for painting style, light and mood. If a concept
