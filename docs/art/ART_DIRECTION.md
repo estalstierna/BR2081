@@ -1322,7 +1322,8 @@ Rules that differ from the rest of the guide:
 - Light grey-blue paper background with dark panels, like an art bible page.
 - Our own designs only. If you upload another game's sheet as a layout
   reference, the prompt says to copy the **layout** only.
-- **No crowns anywhere.** The monarchy was abolished in 2057. The Met's badge
+- **No crowns anywhere**, except as the emblem of the Restoration (the
+  monarchist faction). The monarchy was abolished in 2057. The Met's badge
   is the Meridian mark (a thin vertical cyan line through a ring) with the
   word MET.
 
@@ -1604,3 +1605,297 @@ Match the style, framing and lighting of the reference image.
 ```
 
 Reference image: `public/assets/sheets/sheet_needle.jpg` (the approved sheet).
+
+### 5.5 `sheet_replicants.png`: replicant models
+
+```
+Wide 3:2 character concept sheet (art bible page) for a noir role-playing
+game set in London in 2081. Painterly digital concept art with crisp
+technical layout, visible brush strokes on the figures. Light grey-blue
+textured paper background, dark slate header bar and panel frames.
+
+HEADER (exact text)
+"MERIDIAN LICENSED LABOUR — REPLICANT MODELS"
+A small round badge in the top-left corner: a thin vertical cyan line
+through a silver ring.
+
+MAIN AREA: LINE-UP
+Four artificial humans (replicants) standing side by side, full body, front
+view, against a faint height chart. They look completely human. Each has a
+small line of tiny red tattooed marks like a serial code under the left eye
+(not legible). A short label under each figure:
+1. "M2 PORTER": a huge, broad man built for heavy dock and sewer labour,
+   shaved head, faded orange work overalls, thermal shirt, a dock hook on a
+   strap, heavy boots. Patient, tired.
+2. "M4 STEWARD": a slim, graceful young woman for household service, neat
+   hair pinned up, a dark grey servant's dress with a crisp white collar and
+   apron, gloves. Gentle, eager to please.
+3. "M6 WARDEN": a calm person in their thirties for medicine and technical
+   work, pale blue scrubs under a long grey lab coat, a tablet, a stylus
+   behind the ear. Intelligent, watchful.
+4. "M8 SENTINEL": a tall, lean, very still figure for security and military
+   work, close-cropped hair, a plain black high-collared uniform without
+   insignia, black gloves. Cold, alert, dangerous.
+
+RIGHT COLUMN: DETAIL PANELS (each with a short label)
+1. "SERIAL": a close-up of an eye with the red serial marks beneath it.
+2. "LABOUR CARD": a worn plastic ID card on a lanyard with a photo, a
+   holographic cyan strip and a red band (tiny unreadable text only).
+3. "CURFEW BAND": a thin grey wristband with a small cyan light.
+4. "BURNED SERIAL": the same eye area with a raw, healing burn where a
+   serial was removed, a small clinic dressing at the edge. No gore.
+5. "INCEPT": an empty, softly lit glass pod in a clean white room, cyan
+   light, mist on the floor.
+
+BOTTOM ROW (short labels)
+"INDENTURE: 12–20 YEARS", "NO VOTE · NO PROPERTY · NO MARRIAGE",
+"CURFEW 22:00".
+
+PALETTE STRIP (bottom right, five swatches with labels)
+"WORK ORANGE #B8612E", "SERVICE GREY #3A3F47", "CLINIC BLUE #9DB8C9",
+"SERIAL RED #C8323A", "MERIDIAN CYAN #5FD6E0".
+
+LIGHT AND MOOD
+Even, slightly clinical light with a faint warm amber key from the left and
+cool cyan rim from the right. Quiet, sad, dignified. They are people who
+are treated as property.
+
+MUST NOT CONTAIN
+No robots, no visible machinery, no glowing eyes, no barcodes on foreheads.
+No gore. No crowns. No other text than the labels listed. No cartoon style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and layout only. If a
+concept sheet from another game is uploaded, copy only its layout.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference images: `public/assets/sheets/sheet_police_patrol.jpg` (layout) and
+the Wren portrait `public/assets/por_wren.jpg` (how a replicant looks).
+
+### 5.6 `sheet_factions.png`: factions and symbols
+
+```
+Wide 16:9 graphic identity sheet (art bible page) for a noir role-playing
+game set in London in 2081. Painterly digital concept art in neat panels
+with short labels. Light grey-blue textured paper background, dark slate
+header bar and panel frames.
+
+HEADER (exact text)
+"LONDON 2081 — FACTIONS & SYMBOLS"
+
+FIVE COLUMNS, ONE PER FACTION. Each column, top to bottom:
+a clean emblem on a dark round badge, the faction name as a short label,
+the same symbol as rough spray-painted graffiti on wet brick, one small
+painted figure of a typical member, and two colour swatches.
+
+1. "MERIDIAN": emblem a thin vertical cyan line through a silver ring.
+   Graffiti: none; instead the emblem glowing on a clean glass wall.
+   Member: an executive in a perfect charcoal suit with a cyan lapel pin,
+   completely dry under a transparent umbrella. Colours: cyan, charcoal.
+2. "THE TIDE": emblem a stylised breaking wave inside a ring of rope.
+   Graffiti: the wave in white on a flooded wall at waterline.
+   Member: a smuggler in an oilskin with a rope over one shoulder and a wave
+   tattoo on the neck, a lantern. Colours: deep teal, oilskin brown.
+3. "THE LANTERN": emblem a small old-fashioned lantern with a single flame.
+   Graffiti: a tiny lantern chalked low on a tunnel wall, easy to miss.
+   Member: a replicant in a hooded coat with the serial under the eye
+   covered by a scarf, holding a lantern. Colours: warm flame amber, soot.
+4. "GUILD OF HANDS": emblem two clasped hands inside a cog.
+   Graffiti: the clasped hands in red paint on a dock gate.
+   Member: a dock worker in a waxed union jacket and flat cap with the
+   embroidered badge. Colours: union red, waxed green.
+5. "THE RESTORATION": emblem an old-fashioned crown above crossed oak
+   leaves, in faded gold (this faction wants the abolished monarchy back).
+   Graffiti: a crown in gold paint on a boarded-up palace railing.
+   Member: a young aristocrat in a long velvet coat with a gold pin and a
+   silk scarf over the mouth. Colours: faded gold, royal purple.
+
+BOTTOM STRIP (exact text, small)
+"THE MET SERVES MERIDIAN · EVERYONE ELSE SERVES THEMSELVES"
+
+LIGHT AND MOOD
+Night, rain, each column lit in its faction's own colour. Graphic and
+readable: each symbol must work as a small game icon.
+
+MUST NOT CONTAIN
+Crowns only in THE RESTORATION column. No real-world political symbols, no
+real company logos. No other text than the labels listed. No cartoon style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and layout only.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: `public/assets/sheets/sheet_london.jpg`.
+
+### 5.7 `sheet_people.png`: the people of London 2081
+
+```
+Wide 16:9 costume concept sheet (art bible page) for a noir role-playing
+game set in London in 2081. Painterly digital concept art with crisp
+technical layout, visible brush strokes on the figures. Light grey-blue
+textured paper background, dark slate header bar and panel frames.
+
+HEADER (exact text)
+"LONDON 2081 — PEOPLE OF THE CITY"
+
+MAIN AREA: A LINE-UP OF EIGHT FIGURES
+Full body, front view, standing in a row on wet pavement, each with a short
+label underneath. Mixed ages, genders and ethnicities, as in real London.
+1. "DOCKER": heavy waxed jacket, hi-vis strips faded to grey, flat cap,
+   cloth filter mask, work gloves.
+2. "MARKET TRADER": quilted coat, patterned head wrap, apron, fingerless
+   gloves, a ladle or scales.
+3. "STACK DWELLER": layered second-hand clothes, a plastic rain poncho over
+   a hoodie, a cheap filter mask, a child on the hip.
+4. "OFFICE CLERK": a cheap grey suit, a Meridian lanyard, a folding
+   umbrella, a tired face lit by a handheld screen.
+5. "MERIDIAN EXECUTIVE": a perfect charcoal suit and long coat, completely
+   dry, a transparent umbrella, a cyan lapel pin.
+6. "OFF-WORLD TOURIST": bright, expensive, clean weatherproof clothes, a
+   camera, a clear breathing mask, slightly too healthy.
+7. "STREET KID": a much-too-big hoodie, bare ankles, scavenged boots,
+   sharp eyes.
+8. "PENSIONER": an old wool coat, a flat cap or rain bonnet, a shopping
+   trolley, a real paper newspaper.
+
+RIGHT COLUMN: DETAIL PANELS (each with a short label)
+1. "FILTER MASKS": four masks side by side, from a cloth rag to a sleek
+   clear executive mask.
+2. "CREDIT GRADE": a small card in six colours from "A" (gold) to "F"
+   (grey), showing that class is now a credit rating.
+3. "RAIN GEAR": umbrellas, ponchos, oilskins and plastic bags on heads.
+4. "STREET FOOD": a bowl of noodles, a grey protein loaf, a cup of brew.
+
+PALETTE STRIP (bottom right, five swatches with labels)
+"WET WOOL #3B3A3E", "FADED HI-VIS #8E8A5C", "PONCHO #4F6B73",
+"EXECUTIVE CHARCOAL #22252B", "SODIUM #F0A64A".
+
+LIGHT AND MOOD
+Night, rain, sodium street light from the left, cyan from screens on the
+right. Tired, ordinary people in an extraordinary city.
+
+MUST NOT CONTAIN
+No crowns. No police or replicant serials on these figures. No readable
+text except the labels listed. No cartoon style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and layout only.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: `public/assets/sheets/sheet_police_patrol.jpg`.
+
+### 5.8 `sheet_vehicles.png`: vehicles and transport
+
+```
+Wide 16:9 vehicle concept sheet (art bible page) for a noir role-playing
+game set in London in 2081. Painterly digital concept art in neat panels
+with short labels. Light grey-blue textured paper background, dark slate
+header bar and panel frames.
+
+HEADER (exact text)
+"LONDON 2081 — VEHICLES & TRANSPORT"
+
+PANELS, each vehicle shown in a three-quarter view plus a small side
+silhouette, with a short label. All of them wet, worn and lived-in.
+1. "WATER TAXI": a long narrow boat like a Venetian gondola rebuilt from
+   scrap, a canvas canopy, a single lantern on a pole, a small electric
+   motor, a boatman in an oilskin.
+2. "MET PATROL LAUNCH": a fast dark navy police boat, low and sharp, a
+   searchlight, the cyan-line-in-ring badge and "MET" on the hull, silver
+   reflective stripes.
+3. "TIDE RUNNER": a low black smuggling boat with no lights, patched hull,
+   crates under tarpaulin, a wave symbol painted small near the bow.
+4. "MERIDIAN FLYER": a sleek private aircar for executives, smooth dark
+   glass and black panels, four ducted fans, thin cyan light lines, landing
+   on a rooftop pad in the rain.
+5. "MET AIR UNIT": a heavier police aircar, boxy and armoured, navy with
+   silver stripes, a searchlight and loudspeaker, rain streaming off it.
+6. "TRAM": an old London double-decker tram converted to run on a rail
+   above the flood, rust, warm lit windows, packed with commuters.
+7. "OFF-WORLD SHUTTLE": a huge white launch vehicle on the pad at
+   Heathrow Ascension, floodlights, steam, tiny people queuing below.
+
+BOTTOM: SCALE STRIP
+All seven as small silhouettes in a row next to a human figure, labelled
+"SCALE".
+
+PALETTE STRIP (bottom right, five swatches with labels)
+"HULL BLACK #121418", "MET NAVY #1A2433", "RUST #6B4A35",
+"MERIDIAN CYAN #5FD6E0", "LANTERN #F0A64A".
+
+LIGHT AND MOOD
+Night, heavy rain, searchlights and lanterns, reflections on water.
+
+MUST NOT CONTAIN
+No crowns. No designs copied from existing films or games. No readable text
+except the labels and "MET" on the police vehicles. No cartoon style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and layout only.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: `public/assets/sheets/sheet_london.jpg`.
+
+### 5.9 `sheet_props.png`: technology and props
+
+```
+Wide 3:2 prop concept sheet (art bible page) for a noir role-playing game
+set in London in 2081. Painterly digital concept art: each object painted
+on its own small panel, like an inventory catalogue, with a short label.
+Light grey-blue textured paper background, dark slate header bar and panel
+frames.
+
+HEADER (exact text)
+"LONDON 2081 — TECHNOLOGY & PROPS"
+
+GRID OF TWELVE PANELS (each with a short label)
+1. "LABOUR CARD": a worn plastic replicant ID card on a lanyard, photo,
+   cyan holographic strip, red band (tiny unreadable text only).
+2. "MEMORY CHIP": a small grey chip with a household seal, the size of a
+   fingernail, in a scratched case.
+3. "CHIP VIEWER": a tiny cracked handheld viewer, like a child's toy,
+   showing a blurred warm image of a birthday cake.
+4. "EMPATHY KIT": a handheld device with a single lens on a short arm and
+   a small cyan screen showing three bars.
+5. "MERIDIAN SCRIP": banknotes and thin coins with the cyan-line-in-ring
+   mark and the symbol "₥", worn and folded.
+6. "FILTER MASK": a cloth-and-carbon filter mask with a round metal filter.
+7. "SERVICE PISTOL": a compact, old-fashioned police pistol in a holster.
+8. "BURN GEL": a dented tube of medical gel and a roll of clinic tape.
+9. "RATION CARD": a paper ration card with punched holes and stamps.
+10. "PROTEIN LOAF": a grey loaf in clear plastic wrap, with a single slice
+    cut off.
+11. "NOTEBOOK": a battered paper police notebook with a pencil and a
+    rubber band.
+12. "KEEPSAKES": a tin horse, a music box, a faded photograph, a wind-up
+    watch and a pressed daisy laid out together.
+
+PALETTE STRIP (bottom right, five swatches with labels)
+"PLASTIC GREY #8A9399", "SCRIP GREEN #4E6B5A", "BRASS #A07B3B",
+"MERIDIAN CYAN #5FD6E0", "SERIAL RED #C8323A".
+
+LIGHT AND MOOD
+Each object lit like a museum catalogue, with a warm amber key light and a
+cool cyan rim, a few rain drops, worn and used. Objects that each tell a
+small story.
+
+MUST NOT CONTAIN
+No crowns. No real brand names or logos. No readable text except the labels
+and the "₥" symbol. No cartoon style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and layout only.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: `public/assets/sheets/sheet_police_patrol.jpg` (the
+equipment row there shows the right style for props).
