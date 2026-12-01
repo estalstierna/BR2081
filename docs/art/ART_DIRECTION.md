@@ -1303,6 +1303,11 @@ are also shown in the game, in the **Dossier**.
 | `public/assets/sheets/sheet_police_tactical.jpg` | Tactical unit, armour, HUD scan | Raids, riots, sweeps |
 | `public/assets/sheets/sheet_london.jpg` | City map, civic buildings, infrastructure, palette | Any new district or building |
 | `public/assets/sheets/sheet_needle.jpg` | The Meridian Needle from every side | Anything with the Needle in it |
+| `public/assets/sheets/sheet_replicants.jpg` | The four replicant models, serial, Labour Card, curfew band | Any replicant |
+| `public/assets/sheets/sheet_factions.jpg` | Emblems, graffiti, a typical member and colours for each faction | Faction members, graffiti, icons |
+| `public/assets/sheets/sheet_people.jpg` | Eight kinds of Londoner, masks, credit grades, rain gear, food | Any civilian |
+| `public/assets/sheets/sheet_vehicles.jpg` | Boats, aircars, the tram, the off-world shuttle | Any vehicle |
+| `public/assets/sheets/sheet_props.jpg` | Labour Card, memory chip, scrip, keepsakes and other objects | Any object or item icon |
 
 For a new image, upload the relevant sheet **and** the style reference
 (`master.jpg` for scenes, the Okafor-Lyle portrait for portraits).
@@ -1899,3 +1904,76 @@ Match the style, framing and lighting of the reference image.
 
 Reference image: `public/assets/sheets/sheet_police_patrol.jpg` (the
 equipment row there shows the right style for props).
+
+### 5.10 `sheet_signage.png`: propaganda and street signs
+
+```
+Wide 3:2 graphic design concept sheet (art bible page) for a noir
+role-playing game set in London in 2081. Painterly digital concept art:
+each poster or sign painted on its own panel as it looks in the street,
+wet, worn, half torn, with a short label above. Light grey-blue textured
+paper background, dark slate header bar and panel frames.
+
+HEADER (exact text)
+"LONDON 2081 — PROPAGANDA & SIGNAGE"
+A small round badge in the top-left corner: a thin vertical cyan line
+through a silver ring.
+
+TOP ROW: POSTERS (each with a short label; poster text exactly as written)
+1. "MERIDIAN": a clean corporate poster on a glass wall, a calm woman's face
+   in cyan and white, the cyan-line-in-ring mark, the slogan
+   "EVERY HOUR, ACCOUNTED FOR."
+2. "OFF-WORLD": a glowing recruitment poster with a bright alien sunrise
+   over green fields and a white shuttle, the slogan "A NEW LIFE AWAITS",
+   small text "HEATHROW ASCENSION". Peeling at one corner.
+3. "LABOUR NOTICE": an official grey-and-red public notice pasted on brick,
+   the heading "CURFEW 22:00" and below it "REPORT IRREGULAR LABOUR".
+4. "THE MET": a faded police recruitment poster, a constable in the long
+   navy greatcoat under an umbrella, the slogan "JOIN THE MET", torn,
+   with graffiti scribbles over it.
+
+MIDDLE ROW: STREET WALL
+5. "THE WALL": one long stretch of wet Victorian brick covered in layers of
+   torn posters, a red Guild flyer reading "HUMAN HANDS FOR HUMAN WORK",
+   a gold spray-painted crown with "IT WILL RETURN" beneath it, a tiny
+   chalked lantern low near the ground, a white painted wave at the
+   waterline. Rain running down everything.
+
+BOTTOM ROW: SIGNS (each with a short label; sign text exactly as written)
+6. "STREET SIGN": a classic London black-and-white enamel street sign on
+   brick, "ROUPELL STREET SE1", rusted screws, a newer Meridian cyan tag
+   stuck beside it.
+7. "PUB SIGN": a hanging painted wooden pub sign of a duck swimming in
+   floodwater, the name "THE DROWNED DUCK", wet, swinging slightly.
+8. "FLOOD MARK": a stone wall with painted flood-level lines and years
+   "2044", "2054", the highest line far above head height.
+9. "CHECKPOINT": a steel sign with a cyan screen above a scanner gate,
+   "LABOUR CARDS READY".
+10. "UNDERGROUND": an old Underground roundel sign, red ring and blue bar,
+    the bar left blank, half under water, a rope tied to it.
+
+PALETTE STRIP (bottom right, five swatches with labels)
+"POSTER WHITE #E4E1D8", "MERIDIAN CYAN #5FD6E0", "NOTICE RED #C8323A",
+"ENAMEL BLACK #15171B", "SODIUM #F0A64A".
+
+LIGHT AND MOOD
+Night, rain, posters lit by street lamps and the glow of screens. The city
+talks to its people all the time, and the people talk back in paint.
+
+MUST NOT CONTAIN
+Crowns only in the gold graffiti. No real brands, real political parties
+or real company logos. No text except the labels and the words written in
+quotes above. No cartoon style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and layout only.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference images: `public/assets/sheets/sheet_factions.jpg` and
+`public/assets/sheets/sheet_props.jpg`.
+
+Tip: this sheet has a lot of text. If words come out wrong, fix one panel
+at a time: *"Keep everything, but make the poster in panel 2 read
+'A NEW LIFE AWAITS'."*

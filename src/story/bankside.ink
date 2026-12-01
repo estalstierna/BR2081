@@ -68,6 +68,7 @@ She turns her back on you to stir a pot that doesn't need stirring. Maybe tomorr
 -> bisi_talk.opts
 
 === wren_talk ===
+~ set_flag("met_wren")
 { wren_talk == 1:
     A woman in scrubs and a worn cardigan looks up from a sterilising tray. Small, calm. A red serial number under her left eye that she makes no effort to hide.
     Wren: You're Varley's new rookie. Sit down before you fall down.

@@ -542,6 +542,7 @@ features easy.
 | 2026-11-29 | Tone and content rules (6.4). |
 | 2026-11-29 | v0.2 split in three steps. Step 1 built: duty board with 8 patrol jobs (max 2 a day, 4-day cooldown), the Standoff (talk, threaten, cover, aim, shoot, rush, back off; 4 rounds), shift pay by rank (₥55 + ₥15 per rank), a flat on Roupell Street offered at the first promotion (₥220 a week, better sleep). |
 | 2026-12-01 | Concept sheets approved as canon: patrol and tactical police, London 2081, the Meridian Needle (now a tapering glass spire). Shown in the game's Dossier. |
+| 2026-12-01 | Five more sheets approved: replicant models, factions and symbols, people of the city, vehicles, technology and props. Added to the Dossier with unlocks. |
 
 ## 10. Open questions
 

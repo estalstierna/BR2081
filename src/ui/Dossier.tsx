@@ -1,6 +1,11 @@
 // The Dossier: approved concept sheets, unlocked as you play.
 import { useEffect, useState } from "react";
-import type { GameState } from "../engine/types";
+import { START_REP } from "../content/world";
+import type { FactionId, GameState } from "../engine/types";
+
+/** Factions whose standing with you has changed from the start. */
+const factionsMet = (s: GameState) =>
+  (Object.keys(START_REP) as FactionId[]).filter((f) => s.rep[f] !== START_REP[f]).length;
 
 const base = import.meta.env.BASE_URL + "assets/sheets/";
 
@@ -26,6 +31,41 @@ export const DOSSIER: Entry[] = [
     caption: "The river divides the city. The Needle stands above it. Old brick below, Meridian glass above.",
     unlocked: () => true,
     lockedHint: "",
+  },
+  {
+    id: "sheet_people",
+    title: "People of the City",
+    caption: "Dockers, traders, clerks, tourists. Class used to be an accent; now it is a credit grade, A to F.",
+    unlocked: () => true,
+    lockedHint: "",
+  },
+  {
+    id: "sheet_props",
+    title: "Technology & Props",
+    caption: "Labour Cards, ration cards, scrip and keepsakes. Everything in London is either counted or remembered.",
+    unlocked: () => true,
+    lockedHint: "",
+  },
+  {
+    id: "sheet_replicants",
+    title: "Replicant Models",
+    caption: "Meridian licensed labour: Porter, Steward, Warden, Sentinel. Twelve to twenty years of indenture. No vote, no property, no marriage.",
+    unlocked: (s) => !!s.flags["met_wren"],
+    lockedHint: "Visit the night clinic after dusk to unlock.",
+  },
+  {
+    id: "sheet_factions",
+    title: "Factions & Symbols",
+    caption: "The Met serves Meridian. Everyone else serves themselves.",
+    unlocked: (s) => factionsMet(s) >= 2,
+    lockedHint: "Make your name with two factions to unlock.",
+  },
+  {
+    id: "sheet_vehicles",
+    title: "Vehicles & Transport",
+    caption: "Water taxis, patrol launches, Tide runners, aircars, the tram above the flood, and the shuttle out.",
+    unlocked: (s) => !!s.flags["night_river"] || !!s.flags["case_resolved"] || !!s.jobs?.["job_contraband"],
+    lockedHint: "Watch the river at night to unlock.",
   },
   {
     id: "sheet_police_tactical",

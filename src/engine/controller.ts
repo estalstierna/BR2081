@@ -147,6 +147,7 @@ export class Game {
   travel(locationId: string) {
     if (this.dialogue || this.state.gameOver || locationId === this.state.location) return;
     this.state.location = locationId;
+    if (locationId === "steps" && this.state.phase === 3) this.state.flags["night_river"] = true;
     log(this.state, `You go to ${locationById(locationId).short}.`, "info");
     this.changed();
   }
