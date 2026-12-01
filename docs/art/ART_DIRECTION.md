@@ -1308,6 +1308,7 @@ are also shown in the game, in the **Dossier**.
 | `public/assets/sheets/sheet_people.jpg` | Eight kinds of Londoner, masks, credit grades, rain gear, food | Any civilian |
 | `public/assets/sheets/sheet_vehicles.jpg` | Boats, aircars, the tram, the off-world shuttle | Any vehicle |
 | `public/assets/sheets/sheet_props.jpg` | Labour Card, memory chip, scrip, keepsakes and other objects | Any object or item icon |
+| `public/assets/sheets/sheet_signage.jpg` | Posters, graffiti, street, pub and checkpoint signs | Any wall, poster or sign in a scene |
 
 For a new image, upload the relevant sheet **and** the style reference
 (`master.jpg` for scenes, the Okafor-Lyle portrait for portraits).

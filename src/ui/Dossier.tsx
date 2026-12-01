@@ -47,6 +47,13 @@ export const DOSSIER: Entry[] = [
     lockedHint: "",
   },
   {
+    id: "sheet_signage",
+    title: "Propaganda & Signage",
+    caption: "The city talks to its people all the time, and the people talk back in paint.",
+    unlocked: (s) => s.day >= 2,
+    lockedHint: "Survive your first day to unlock.",
+  },
+  {
     id: "sheet_replicants",
     title: "Replicant Models",
     caption: "Meridian licensed labour: Porter, Steward, Warden, Sentinel. Twelve to twenty years of indenture. No vote, no property, no marriage.",
