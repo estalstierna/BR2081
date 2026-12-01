@@ -1262,3 +1262,287 @@ then it shows drawn placeholders.
 - Extra expressions (angry, sad, scared) are planned for a later version.
   Save good extra versions if you get them, e.g. `por_wren_sad.png`, but the
   game does not use them yet.
+
+---
+
+## 5. Concept sheets (reference art)
+
+Concept sheets lock down how things look, so every later image agrees. They
+are used as **reference images** for new art, and can be shown in the game
+later (a codex or gallery).
+
+Rules that differ from the rest of the guide:
+
+- Sheets **may** have short labels and headings. Keep every label to one to
+  four words and write the exact words in the prompt; image tools garble
+  long text. If a label comes out misspelt, ask the tool to fix that label
+  only.
+- Light grey-blue paper background with dark panels, like an art bible page.
+- Our own designs only. If you upload another game's sheet as a layout
+  reference, the prompt says to copy the **layout** only.
+- **No crowns anywhere.** The monarchy was abolished in 2057. The Met's badge
+  is the Meridian mark (a thin vertical cyan line through a ring) with the
+  word MET.
+
+### 5.1 `sheet_police_patrol.png`: the Met patrol constable
+
+```
+Wide 3:2 character concept sheet (art bible page) for a noir role-playing
+game set in London in 2081. Painterly digital concept art with crisp
+technical layout, visible brush strokes on the figures. Light grey-blue
+textured paper background, dark slate header bar and panel frames.
+
+HEADER (exact text)
+"MET-MERIDIAN CONSTABULARY — PATROL UNIFORM"
+A small round badge in the top-left corner: a thin vertical cyan line
+through a silver ring.
+
+MAIN AREA: TURNAROUND
+The same police constable shown three times, full body, standing straight:
+front view, side view, back view. Gender-neutral build, face visible in the
+front view: tired, calm, ordinary. The uniform:
+- A long dark navy waterproof greatcoat reaching below the knee, double-
+  breasted, high stand-up collar, heavy and wet-looking, a short shoulder
+  cape for the rain.
+- Two thin silver-white reflective bands around each upper sleeve and one
+  around the hem of the coat.
+- On the back of the coat, in silver-grey block letters: "MET".
+- A modernised British police custodian helmet in dark navy, rounded, with
+  a small badge on the front: the cyan line through a silver ring. No crown.
+- Plain shoulders (rank is shown on the sleeve).
+- A black leather duty belt over the coat with pouches, a holstered pistol
+  on the right hip, a radio clipped to the left shoulder with a coiled cord.
+- A cloth-and-carbon filter mask hanging around the neck.
+- Dark trousers, heavy black waterproof boots.
+- In the side view, a long black umbrella hooked on the belt.
+
+RIGHT COLUMN: DETAIL PANELS (each with a short label)
+1. "COLLAR BADGE": the cyan-line-in-ring badge on the collar.
+2. "SLEEVE BANDS": the reflective bands, close up, wet.
+3. "RANK": three small sleeve patches side by side: blank (constable),
+   three chevrons (sergeant), one silver bar (inspector).
+4. "FILTER MASK": the cloth filter mask, close up.
+5. "HELMET": the custodian helmet from the side.
+
+BOTTOM ROW: EQUIPMENT (each with a short label)
+"SIDEARM" (a compact old-fashioned service pistol in a holster),
+"EMPATHY KIT" (a small handheld device with a single lens on a short arm
+and a tiny cyan screen), "NOTEBOOK" (a battered paper notebook and pencil:
+paper matters again), "HANDCUFFS", "UMBRELLA" (a long black service umbrella).
+
+PALETTE STRIP (bottom right, five swatches with labels)
+"NAVY #1A2433", "SLATE #2C3644", "SILVER #A9B2BC", "SODIUM #F0A64A",
+"CYAN #5FD6E0".
+
+LIGHT AND MOOD
+Even studio light on the figures with a faint warm amber key from the left
+and cool cyan rim from the right. Rain beads on the coat. Worn, practical,
+underpaid, very British.
+
+MUST NOT CONTAIN
+No crowns. No gas-mask helmets, no armbands. No other text than the labels
+listed. No cartoon or anime style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and mood. If a concept
+sheet from another game is uploaded, copy only its layout, never its designs.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: `master.jpg` (and optionally a concept sheet for layout).
+
+### 5.2 `sheet_police_tactical.png`: the Met tactical unit
+
+```
+Wide 3:2 character concept sheet (art bible page) for a noir role-playing
+game set in London in 2081. Painterly digital concept art with crisp
+technical layout, visible brush strokes on the figures. Light grey-blue
+textured paper background, dark slate header bar and panel frames.
+
+HEADER (exact text)
+"MET-MERIDIAN CONSTABULARY — TACTICAL UNIT"
+A small round badge in the top-left corner: a thin vertical cyan line
+through a silver ring.
+
+MAIN AREA: TURNAROUND
+The same tactical officer shown three times, full body: front view, side
+view, back view. Used for riots, raids and Labour Card sweeps; paid for by
+Meridian and better equipped than the ordinary police. The kit:
+- A rounded matte navy-black helmet with a wide smoked visor that shows a
+  faint face behind it, a thin cyan light line around the rim, and a short
+  built-in filter on the jaw. Not a gas-mask face.
+- Layered dark navy ballistic armour plates over a shortened version of the
+  patrol greatcoat (thigh length), high collar, the same silver reflective
+  bands around the upper sleeves, now with a thin cyan line next to them.
+- On the back plate, in silver-grey block letters: "MET TACTICAL".
+- Armoured gloves, knee and shin guards over heavy boots.
+- A transparent riot shield with the cyan-line-in-ring mark in its centre.
+- A short black carbine on a sling and an extending baton.
+- A waterproof rain cape rolled on the back of the shoulders.
+
+RIGHT COLUMN: DETAIL PANELS (each with a short label)
+1. "VISOR": the helmet from the front, rain on the smoked visor.
+2. "RIM LIGHT": the cyan light line on the helmet, glowing.
+3. "BACK PLATE": the "MET TACTICAL" lettering, worn and scratched.
+4. "SHIELD": the riot shield, rain-streaked.
+5. "BOOT": the armoured boot and its tread.
+
+BOTTOM ROW: EQUIPMENT (each with a short label)
+"CARBINE", "BATON", "FLASH CHARGE" (a small grenade-like canister),
+"RESTRAINTS" (heavy plastic cuffs), "SCANNER" (a rugged handheld Labour
+Card scanner with a cyan screen).
+
+PALETTE STRIP (bottom right, five swatches with labels)
+"NAVY #1A2433", "ARMOUR #12161D", "SILVER #A9B2BC", "CYAN #5FD6E0",
+"WARNING RED #E05A5A".
+
+LIGHT AND MOOD
+Colder than the patrol sheet: mostly cyan rim light, only a little warm
+amber. Rain beads on the armour. Intimidating, anonymous, corporate.
+
+MUST NOT CONTAIN
+No crowns. No gas-mask faces, no armbands. No other text than the labels
+listed. No cartoon or anime style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and mood. If a concept
+sheet from another game is uploaded, copy only its layout, never its designs.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: the finished patrol sheet, so both uniforms belong together.
+
+### 5.3 `sheet_london.png`: London 2081, visual identity
+
+```
+Wide 16:9 world concept sheet (art bible page) for a noir role-playing game
+set in London in 2081. Painterly digital concept art in neat panels with
+short labels. Light grey-blue textured paper background, dark slate header
+bar and panel frames with a thin cyan line under the header.
+
+HEADER (exact text)
+"LONDON 2081 — VISUAL IDENTITY"
+Subtitle: "MASTER SHEET — THE CITY"
+
+PANEL 1, LARGE, TOP LEFT: "CITY MAP"
+A painted top-down map of London with the River Thames as a wide dark band
+running through the middle. Districts outlined in thin white lines, each
+with a short label:
+"SQUARE MILE" (north bank, a sealed dome of glass and the tower),
+"WESTMINSTER SHALLOWS" (west, half under water),
+"BANKSIDE" (south bank, opposite the tower),
+"DROWNED EAST" (east, tower tops sticking out of the water, hatched in blue),
+"DEEP LINES" (dotted lines of old underground tunnels),
+"THAMES BARRIER" (ruined gates far east),
+"HEATHROW ASCENSION" (far west, a launch tower).
+A tiny north arrow. The flooded areas are clearly shown as water.
+
+PANEL 2, TALL, RIGHT: "THE MERIDIAN NEEDLE"
+A colossal, monolithic tower of dark smoked glass and black stone, far
+taller than anything else, rising into the clouds, thin cyan light lines
+running up its edges, red aircraft lights near the top. At its base, the
+dome of St Paul's Cathedral sits enclosed inside the glass like a museum
+object. A height scale on the left with labels "0 m", "400 m", "800 m",
+"1200 m".
+
+PANEL 3, ROW OF THREE: "CIVIC"
+"LAMBETH STATION" (a Victorian brick police station with tall arched
+windows and a blue police lamp), "GLASS ASSEMBLY" (a glass hall on stilts
+over flooded Parliament Square, Big Ben's tower behind it half in water),
+"MERIDIAN HOUSING" (tall stacks of capsule apartments with gantries and
+laundry).
+
+PANEL 4, ROW OF FIVE SMALL: "INFRASTRUCTURE"
+"FILTER TOWER" (a rusted air-filter chimney), "CHECKPOINT" (a Labour Card
+scanner gate), "HOLO BILLBOARD" (a giant calm woman's face in cyan),
+"FLOOD GATE" (a steel gate on an old canal), "WATER TAXI" (a narrow boat
+with a lantern).
+
+PANEL 5, ROW OF THREE: "THE EDGES"
+"DROWNED EAST" (towers in the water with rope bridges), "DEEP LINES" (an
+old Underground entrance with its round sign, half flooded, no readable
+station name), "THAMES BARRIER" (rusted barrier gates in the estuary).
+
+RULE LINES under panels (exact text, small):
+"THE RIVER DIVIDES THE CITY · THE NEEDLE STANDS ABOVE IT"
+"OLD BRICK BELOW · MERIDIAN GLASS ABOVE"
+
+PALETTE STRIP (bottom right, six swatches with labels)
+"NIGHT #07090D", "SLATE #2C3644", "BRICK #6B3A2E", "SODIUM #F0A64A",
+"MERIDIAN CYAN #5FD6E0", "WARNING RED #E05A5A".
+
+LIGHT AND MOOD
+Every illustration at night in the rain, warm amber for old London, cold
+cyan for Meridian. Melancholic, grand, drowning.
+
+MUST NOT CONTAIN
+No crowns. No alien or sci-fi metal on old buildings: Meridian is glass,
+black stone and cyan light only; everything else is old brick, stone and
+rust. No other text than the labels listed. No cartoon style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and mood. If a concept
+sheet from another game is uploaded, copy only its layout, never its designs.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: `master.jpg`.
+
+### 5.4 `sheet_needle.png`: the Meridian Needle, structural reference
+
+```
+Wide 3:2 architecture concept sheet (art bible page) for a noir
+role-playing game set in London in 2081. Painterly digital concept art in
+neat panels with short labels. Light grey-blue textured paper background,
+dark slate header bar and panel frames.
+
+HEADER (exact text)
+"THE MERIDIAN NEEDLE — STRUCTURAL REFERENCE"
+
+THE BUILDING
+The headquarters of Meridian Holdings in the City of London. One colossal
+monolithic skyscraper of dark smoked glass and polished black stone, square
+in plan with chamfered corners, tapering very slightly, so tall it vanishes
+into the clouds. Thin, precise cyan light lines run vertically up all four
+corners. Small clusters of red aircraft lights. At the base, a vast glass
+atrium encloses the real dome of St Paul's Cathedral, kept inside like a
+museum object, warm light on the old stone. Floodwater laps at the outer
+plaza. Not alien, not organic: clean, corporate, monumental.
+
+PANELS (each with a short label)
+1. "FRONT ELEVATION" (large, left): the whole tower in the rain with a
+   height scale "0 m", "400 m", "800 m", "1200 m", the top in the clouds.
+2. "SIDE ELEVATION": a narrow side view.
+3. "PLAN VIEW": seen from above, the square tower and the round dome inside
+   its base, the river below.
+4. "BASE — ST PAUL'S": the dome inside the glass atrium, tiny people for
+   scale, warm light on stone, cold cyan on glass.
+5. "CORNER LINES": close-up of a corner with the cyan light line and rain
+   running down the glass.
+6. "IN CONTEXT": the tower seen from the flooded South Bank across the
+   Thames, Victorian railway arches in front.
+7. "SCALE": a small silhouette row: "LAMBETH STATION", "BIG BEN",
+   "THE NEEDLE".
+
+PALETTE STRIP (bottom, four swatches with labels)
+"SMOKED GLASS #1B2230", "BLACK STONE #0E1116", "MERIDIAN CYAN #5FD6E0",
+"PORTLAND STONE #B8B2A3".
+
+LIGHT AND MOOD
+Night and dusk, heavy rain, low clouds glowing from below. Silent power.
+
+MUST NOT CONTAIN
+No spikes, no twin prongs, no alien metal, no cables hanging off it. No
+crowns. No other text than the labels listed. No cartoon style.
+
+REFERENCE IMAGE
+Use the reference image for painting style, light and mood. If a concept
+sheet from another game is uploaded, copy only its layout, never its designs.
+
+Match the style, framing and lighting of the reference image.
+```
+
+Reference image: `master.jpg` (the Needle is already in it).
